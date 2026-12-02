@@ -405,7 +405,7 @@ Legenda: ✅ concluída e validada · 🟢 implementada, falta validar ·
 | Repositório `[big-wm]` assinado | ✅ | verificação no Manjaro limpo; openQA `bigwm_update`; VM e OptiPlex r71 |
 | Versão semântica no big-wm | ✅ | `1:1.0.0.r…` no repositório |
 | Relatar problema | ✅ | VM r71: menus e relatório |
-| Coredumps na edição | ✅ | VM da Beta 2 (01/12): core gravado para processo da sessão e para programa iniciado como serviço do usuário (D1 não se reproduz); o relatório conta por programa (big-wm#91). Falta o backtrace resumido no relatório (T15) |
+| Coredumps na edição | 🟡 | VM da Beta 2 (01/12): core gravado para processo da sessão e para programa iniciado como serviço do usuário (D1 não se reproduz); o relatório conta por programa (big-wm#91). Falta o backtrace resumido no relatório (T15) |
 | Guia do usuário | 🟢 | existe; ninguém de fora leu |
 | Upstream do wlmaker | 🔵 | 5 de 180 enviados |
 | Patch 0032 do Window Maker | 🔴 | pronto; depende de envio por e-mail do mantenedor |
