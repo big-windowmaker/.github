@@ -86,10 +86,10 @@
 
 ## 📥 Baixar a ISO
 
-**Versão atual:** Big WindowMaker **Beta 2** (01/12/2026, kernel 6.18).
+**Versão atual:** Big WindowMaker **Beta 2** (02/12/2026, kernel 6.18).
 
 <p align="center">
-  <a href="https://github.com/big-windowmaker/build-iso/releases/tag/big-windowmaker_BETA2_2026-12-01_k618-r80"><img src="https://img.shields.io/badge/Baixar-Beta%202%20de%2001%2F12%2F2026-2d85c6?style=for-the-badge" alt="Baixar a Beta 2 de 01/12/2026"></a>
+  <a href="https://github.com/big-windowmaker/build-iso/releases/tag/big-windowmaker_BETA2_2026-12-02_k618-r82"><img src="https://img.shields.io/badge/Baixar-Beta%202%20de%2002%2F12%2F2026-2d85c6?style=for-the-badge" alt="Baixar a Beta 2 de 02/12/2026"></a>
 </p>
 
 A ISO tem 4,9 GiB (5,3 GB) e o GitHub limita cada arquivo a 2 GB, por isso ela vem em
@@ -98,10 +98,10 @@ A ISO tem 4,9 GiB (5,3 GB) e o GitHub limita cada arquivo a 2 GB, por isso ela v
 
 | Arquivo | Tamanho |
 |---|---|
-| [`big-windowmaker_BETA2_2026-12-01_k618-r80.iso.7z.001`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_BETA2_2026-12-01_k618-r80/big-windowmaker_BETA2_2026-12-01_k618-r80.iso.7z.001) | 2,10 GB |
-| [`big-windowmaker_BETA2_2026-12-01_k618-r80.iso.7z.002`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_BETA2_2026-12-01_k618-r80/big-windowmaker_BETA2_2026-12-01_k618-r80.iso.7z.002) | 2,10 GB |
-| [`big-windowmaker_BETA2_2026-12-01_k618-r80.iso.7z.003`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_BETA2_2026-12-01_k618-r80/big-windowmaker_BETA2_2026-12-01_k618-r80.iso.7z.003) | 1,07 GB |
-| [`SHA256SUMS`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_BETA2_2026-12-01_k618-r80/SHA256SUMS) | somas de verificação |
+| [`big-windowmaker_BETA2_2026-12-02_k618-r82.iso.7z.001`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_BETA2_2026-12-02_k618-r82/big-windowmaker_BETA2_2026-12-02_k618-r82.iso.7z.001) | 2,10 GB |
+| [`big-windowmaker_BETA2_2026-12-02_k618-r82.iso.7z.002`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_BETA2_2026-12-02_k618-r82/big-windowmaker_BETA2_2026-12-02_k618-r82.iso.7z.002) | 2,10 GB |
+| [`big-windowmaker_BETA2_2026-12-02_k618-r82.iso.7z.003`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_BETA2_2026-12-02_k618-r82/big-windowmaker_BETA2_2026-12-02_k618-r82.iso.7z.003) | 1,07 GB |
+| [`SHA256SUMS`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_BETA2_2026-12-02_k618-r82/SHA256SUMS) | somas de verificação |
 
 > [!TIP]
 > As ISOs saem como *pre-release*, e o atalho "latest" do GitHub ignora
@@ -120,7 +120,7 @@ de "o pendrive não dá boot".
 ```sh
 # Arch/Manjaro/BigLinux: sudo pacman -S 7zip   ·   Debian/Ubuntu: sudo apt install 7zip
 sha256sum -c SHA256SUMS --ignore-missing          # confere as três partes
-7z x big-windowmaker_BETA2_2026-12-01_k618-r80.iso.7z.001
+7z x big-windowmaker_BETA2_2026-12-02_k618-r82.iso.7z.001
 sha256sum -c SHA256SUMS --ignore-missing          # agora confere também a .iso
 ```
 
@@ -138,13 +138,13 @@ de novo.
 3. Confira a ISO no PowerShell, na pasta dos arquivos:
 
    ```powershell
-   Get-FileHash .\big-windowmaker_BETA2_2026-12-01_k618-r80.iso -Algorithm SHA256
+   Get-FileHash .\big-windowmaker_BETA2_2026-12-02_k618-r82.iso -Algorithm SHA256
    ```
 
 4. O resultado precisa ser igual a:
 
    ```text
-   197256EC045F162DEB4D15ED8F2797B7FA78595FF537D57038726CB7CAEA1DD8
+   A1E5662D2A8443C4D03FB9D7E7E5090F1DC857D920241C76201C653388D917C9
    ```
 
 </details>
@@ -155,14 +155,14 @@ de novo.
 ```sh
 brew install sevenzip
 shasum -a 256 -c SHA256SUMS --ignore-missing
-7zz x big-windowmaker_BETA2_2026-12-01_k618-r80.iso.7z.001
-shasum -a 256 big-windowmaker_BETA2_2026-12-01_k618-r80.iso
+7zz x big-windowmaker_BETA2_2026-12-02_k618-r82.iso.7z.001
+shasum -a 256 big-windowmaker_BETA2_2026-12-02_k618-r82.iso
 ```
 
 </details>
 
 SHA-256 da ISO:
-`197256ec045f162deb4d15ed8f2797b7fa78595ff537d57038726cb7caea1dd8`
+`a1e5662d2a8443c4d03fb9d7e7e5090f1dc857d920241c76201c653388d917c9`
 
 ## 💾 Gravar no pendrive
 
@@ -185,7 +185,7 @@ Use o disco inteiro (`/dev/sdb`), não uma partição (`/dev/sdb1`).
 
 ```sh
 lsblk -o NAME,SIZE,MODEL,TRAN
-sudo dd if=big-windowmaker_BETA2_2026-12-01_k618-r80.iso of=/dev/sdX bs=4M status=progress oflag=sync
+sudo dd if=big-windowmaker_BETA2_2026-12-02_k618-r82.iso of=/dev/sdX bs=4M status=progress oflag=sync
 ```
 
 > [!WARNING]
@@ -513,8 +513,11 @@ menos as mudanças do instalador e da lista de programas da ISO.
   menu no WPrefs, a sessão Wayland mostrava "SessÃ£o" e "ConfiguraÃ§Ãµes".
 - **Dock com Abas 0.3.3:** um programa aberto sem atalho (`.desktop`) aparece
   com o ícone dele, não com o ícone genérico.
-- **Instalador:** no idioma escolhido no live (não no do país) e com os
-  tamanhos das partições legíveis; menu do GRUB da ISO sem número pulado.
+- **Live e instalador:** o idioma escolhido no assistente do live continua
+  depois de sair e entrar de novo (ou trocar para a sessão Wayland); o
+  instalador vem nesse idioma (não no do país) e com os tamanhos das partições
+  legíveis; menu do GRUB da ISO sem número pulado.
+- **Relatar problema** lista os travamentos pelo nome do programa.
 - **Programas:** Filelight (uso do disco); miniaturas de documentos do
   LibreOffice, EPUB e fotos RAW no Thunar.
 
