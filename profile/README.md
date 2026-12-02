@@ -86,10 +86,10 @@
 
 ## 📥 Baixar a ISO
 
-**Versão atual:** Big WindowMaker **Beta 1** (27/11/2026, kernel 6.18).
+**Versão atual:** Big WindowMaker **Beta 2** (01/12/2026, kernel 6.18).
 
 <p align="center">
-  <a href="https://github.com/big-windowmaker/build-iso/releases/tag/big-windowmaker_BETA1_2026-11-27_k618-r74"><img src="https://img.shields.io/badge/Baixar-Beta%201%20de%2027%2F11%2F2026-2d85c6?style=for-the-badge" alt="Baixar a Beta 1 de 27/11/2026"></a>
+  <a href="https://github.com/big-windowmaker/build-iso/releases/tag/big-windowmaker_BETA2_2026-12-01_k618-r80"><img src="https://img.shields.io/badge/Baixar-Beta%202%20de%2001%2F12%2F2026-2d85c6?style=for-the-badge" alt="Baixar a Beta 2 de 01/12/2026"></a>
 </p>
 
 A ISO tem 4,9 GiB (5,3 GB) e o GitHub limita cada arquivo a 2 GB, por isso ela vem em
@@ -98,10 +98,10 @@ A ISO tem 4,9 GiB (5,3 GB) e o GitHub limita cada arquivo a 2 GB, por isso ela v
 
 | Arquivo | Tamanho |
 |---|---|
-| [`big-windowmaker_BETA1_2026-11-27_k618-r74.iso.7z.001`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_BETA1_2026-11-27_k618-r74/big-windowmaker_BETA1_2026-11-27_k618-r74.iso.7z.001) | 2,10 GB |
-| [`big-windowmaker_BETA1_2026-11-27_k618-r74.iso.7z.002`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_BETA1_2026-11-27_k618-r74/big-windowmaker_BETA1_2026-11-27_k618-r74.iso.7z.002) | 2,10 GB |
-| [`big-windowmaker_BETA1_2026-11-27_k618-r74.iso.7z.003`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_BETA1_2026-11-27_k618-r74/big-windowmaker_BETA1_2026-11-27_k618-r74.iso.7z.003) | 1,07 GB |
-| [`SHA256SUMS`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_BETA1_2026-11-27_k618-r74/SHA256SUMS) | somas de verificação |
+| [`big-windowmaker_BETA2_2026-12-01_k618-r80.iso.7z.001`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_BETA2_2026-12-01_k618-r80/big-windowmaker_BETA2_2026-12-01_k618-r80.iso.7z.001) | 2,10 GB |
+| [`big-windowmaker_BETA2_2026-12-01_k618-r80.iso.7z.002`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_BETA2_2026-12-01_k618-r80/big-windowmaker_BETA2_2026-12-01_k618-r80.iso.7z.002) | 2,10 GB |
+| [`big-windowmaker_BETA2_2026-12-01_k618-r80.iso.7z.003`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_BETA2_2026-12-01_k618-r80/big-windowmaker_BETA2_2026-12-01_k618-r80.iso.7z.003) | 1,07 GB |
+| [`SHA256SUMS`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_BETA2_2026-12-01_k618-r80/SHA256SUMS) | somas de verificação |
 
 > [!TIP]
 > As ISOs saem como *pre-release*, e o atalho "latest" do GitHub ignora
@@ -120,7 +120,7 @@ de "o pendrive não dá boot".
 ```sh
 # Arch/Manjaro/BigLinux: sudo pacman -S 7zip   ·   Debian/Ubuntu: sudo apt install 7zip
 sha256sum -c SHA256SUMS --ignore-missing          # confere as três partes
-7z x big-windowmaker_BETA1_2026-11-27_k618-r74.iso.7z.001
+7z x big-windowmaker_BETA2_2026-12-01_k618-r80.iso.7z.001
 sha256sum -c SHA256SUMS --ignore-missing          # agora confere também a .iso
 ```
 
@@ -138,13 +138,13 @@ de novo.
 3. Confira a ISO no PowerShell, na pasta dos arquivos:
 
    ```powershell
-   Get-FileHash .\big-windowmaker_BETA1_2026-11-27_k618-r74.iso -Algorithm SHA256
+   Get-FileHash .\big-windowmaker_BETA2_2026-12-01_k618-r80.iso -Algorithm SHA256
    ```
 
 4. O resultado precisa ser igual a:
 
    ```text
-   E24C9AF6DBD640EA87B0C791B276ECF423DFA873FDFFD28F187EDA350D38F035
+   197256EC045F162DEB4D15ED8F2797B7FA78595FF537D57038726CB7CAEA1DD8
    ```
 
 </details>
@@ -155,14 +155,14 @@ de novo.
 ```sh
 brew install sevenzip
 shasum -a 256 -c SHA256SUMS --ignore-missing
-7zz x big-windowmaker_BETA1_2026-11-27_k618-r74.iso.7z.001
-shasum -a 256 big-windowmaker_BETA1_2026-11-27_k618-r74.iso
+7zz x big-windowmaker_BETA2_2026-12-01_k618-r80.iso.7z.001
+shasum -a 256 big-windowmaker_BETA2_2026-12-01_k618-r80.iso
 ```
 
 </details>
 
 SHA-256 da ISO:
-`e24c9af6dbd640ea87b0c791b276ecf423dfa873fdffd28f187eda350d38f035`
+`197256ec045f162deb4d15ed8f2797b7fa78595ff537d57038726cb7caea1dd8`
 
 ## 💾 Gravar no pendrive
 
@@ -185,7 +185,7 @@ Use o disco inteiro (`/dev/sdb`), não uma partição (`/dev/sdb1`).
 
 ```sh
 lsblk -o NAME,SIZE,MODEL,TRAN
-sudo dd if=big-windowmaker_BETA1_2026-11-27_k618-r74.iso of=/dev/sdX bs=4M status=progress oflag=sync
+sudo dd if=big-windowmaker_BETA2_2026-12-01_k618-r80.iso of=/dev/sdX bs=4M status=progress oflag=sync
 ```
 
 > [!WARNING]
@@ -259,7 +259,7 @@ está. Em cada etapa, confira e clique em **Próximo**, embaixo à direita:
 
 | Etapa | O que fazer |
 |---|---|
-| **Início** | Confira o idioma. |
+| **Início** | Já vem no idioma escolhido no assistente do live; confira. |
 | **Localização** | Região e fuso horário. O mapa já sugere pelo idioma (Brasil: *America / Sao Paulo*). |
 | **Teclado** | Para teclado brasileiro, *Portuguese (Brazil)* > *Padrão* (ABNT2). Teste digitando no campo de baixo (ç, acentos). |
 | **Partições** | **Apagar disco** usa o disco inteiro (Btrfs e, em UEFI, uma partição EFI). Confira o disco no alto: o nome e o tamanho precisam ser os do disco certo. *Particionamento manual* é para manter outro sistema. *Criptografar sistema* é opcional: a senha não pode ter acentos nem ç. |
