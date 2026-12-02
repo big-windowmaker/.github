@@ -405,14 +405,14 @@ Legenda: ✅ concluída e validada · 🟢 implementada, falta validar ·
 | Repositório `[big-wm]` assinado | ✅ | verificação no Manjaro limpo; openQA `bigwm_update`; VM e OptiPlex r71 |
 | Versão semântica no big-wm | ✅ | `1:1.0.0.r…` no repositório |
 | Relatar problema | ✅ | VM r71: menus e relatório |
-| Coredumps na edição | 🟡 | ligados; core não gravado no teste (D1) |
+| Coredumps na edição | ✅ | VM da Beta 2 (01/12): core gravado para processo da sessão e para programa iniciado como serviço do usuário (D1 não se reproduz); o relatório conta por programa (big-wm#91). Falta o backtrace resumido no relatório (T15) |
 | Guia do usuário | 🟢 | existe; ninguém de fora leu |
-| Upstream do wlmaker | 🔵 | 5 de 179 enviados |
+| Upstream do wlmaker | 🔵 | 5 de 180 enviados |
 | Patch 0032 do Window Maker | 🔴 | pronto; depende de envio por e-mail do mantenedor |
 | Revisão humana | 🔴 | nenhum revisor |
 | Orca de ponta a ponta | ⚪ | PLANO.md |
 | Licença do iso-profiles | 🔴 | decisão: o fork fica só aqui; arquivos herdados sem licença |
-| Critérios de Beta | 🟡 | **Beta 1 publicada em 27/11/2026 por decisão do mantenedor** (ISO r74, openQA verde em BIOS e UEFI); abertos: openQA 7 dias seguidos (a ISO roda todo dia desde 27/11, build-iso#29); Orca lendo os menus do Window Maker (o atalho Super+Alt+S e os aplicativos já funcionam); ISO num espelho fora do GitHub com `SHA256SUMS` assinado; 5 pessoas de fora |
+| Critérios de Beta | 🟡 | **Beta 1 publicada em 27/11/2026 por decisão do mantenedor** (ISO r74, openQA verde em BIOS e UEFI); **Beta 2 em 01/12/2026** (ISO r80: inatividade, quedas do Wayland, log da sessão que caiu; testada numa VM: bloqueio e monitor no X11 com DPMS, escurecimento, bloqueio no Wayland); abertos: openQA 7 dias seguidos (a ISO roda todo dia desde 27/11, build-iso#29); Orca lendo os menus do Window Maker (o atalho Super+Alt+S e os aplicativos já funcionam); ISO num espelho fora do GitHub com `SHA256SUMS` assinado; 5 pessoas de fora |
 | AUDITORIA.md | ⚫ | desatualizado; substituído por este documento e pelo PLANO.md |
 
 **Critérios propostos para a Beta 1** (todos verificáveis):
