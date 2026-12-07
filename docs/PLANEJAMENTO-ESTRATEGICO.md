@@ -412,7 +412,7 @@ Legenda: ✅ concluída e validada · 🟢 implementada, falta validar ·
 | Revisão humana | 🔴 | nenhum revisor |
 | Orca de ponta a ponta | ⚪ | PLANO.md |
 | Licença do iso-profiles | 🔴 | decisão: o fork fica só aqui; arquivos herdados sem licença |
-| Critérios de Beta | 🟡 | **Beta 1 publicada em 27/11/2026 por decisão do mantenedor** (ISO r74, openQA verde em BIOS e UEFI); **Beta 2 em 01/12/2026** (ISO r80: inatividade, quedas do Wayland, log da sessão que caiu; testada numa VM: bloqueio e monitor no X11 com DPMS, escurecimento, bloqueio no Wayland; republicada em 02/12 como ISO r82, com o idioma do live mantido no novo login); abertos: openQA 7 dias seguidos (a ISO roda todo dia desde 27/11, build-iso#29); Orca lendo os menus do Window Maker (o atalho Super+Alt+S e os aplicativos já funcionam); ISO num espelho fora do GitHub com `SHA256SUMS` assinado; 5 pessoas de fora |
+| Critérios de Beta | 🟡 | **Beta 1 publicada em 27/11/2026 por decisão do mantenedor** (ISO r74, openQA verde em BIOS e UEFI); **Beta 2 em 01/12/2026** (ISO r80: inatividade, quedas do Wayland, log da sessão que caiu; testada numa VM: bloqueio e monitor no X11 com DPMS, escurecimento, bloqueio no Wayland; republicada em 02/12 como ISO r82, com o idioma do live mantido no novo login); **Beta 3 em 07/12/2026** (ISO r87: revisão completa da sessão, big-wm 1.2.0; openQA verde em BIOS e UEFI); abertos: openQA 7 dias seguidos (a ISO roda todo dia desde 27/11, build-iso#29); Orca lendo os menus do Window Maker (o atalho Super+Alt+S e os aplicativos já funcionam); ISO num espelho fora do GitHub com `SHA256SUMS` assinado; 5 pessoas de fora |
 | AUDITORIA.md | ⚫ | desatualizado; substituído por este documento e pelo PLANO.md |
 
 **Critérios propostos para a Beta 1** (todos verificáveis):
