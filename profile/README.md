@@ -34,7 +34,7 @@
 </p>
 
 > [!IMPORTANT]
-> **Beta 3 — a terceira versão para testes públicos.** O Big WindowMaker já
+> **Beta 3: a terceira versão para testes públicos.** O Big WindowMaker já
 > serve para o dia a dia na sessão X11, e é isso que a Beta quer confirmar com
 > mais pessoas e mais computadores. Instale num computador com **backup** (ou
 > experimente antes no modo live ou numa máquina virtual) e conte o que
@@ -498,27 +498,33 @@ Desde a Beta 2 (02/12), com a revisão completa da sessão (big-wm 1.2.0). Quem
 já instalou recebe tudo pelo `sudo pacman -Syu`, que também troca o filtro de
 ruído antigo do microfone pelo `bigsound`.
 
-- **Tela de bloqueio mais robusta:** só a senha certa desbloqueia, mesmo se o
-  monitor ou o serviço de inatividade mudarem com a tela bloqueada; controles
-  virtuais (Sunshine, Steam Input) não mexem mais no bloqueio nem impedem a
-  inatividade; *Configurações > Tela de bloqueio* ganhou o teclado
-  **Automático**, que segue o modo claro ou escuro.
+- **Tela de bloqueio mais robusta:** no X11, a tela continua bloqueada se o
+  serviço de inatividade ou o do bloqueio (xss-lock) cair ou for reiniciado;
+  controles virtuais (Sunshine, Steam Input) não mexem mais no bloqueio nem
+  impedem a inatividade; em *Configurações > Tela de bloqueio*, o tema do
+  teclado na tela ganhou a opção **Automático**, o padrão, que segue o modo
+  claro ou escuro.
 - **Notificações e área de transferência:** uma imagem ou arquivo estranho
   numa notificação não trava mais o servidor; o *Não perturbe* não apaga o que
   você editou no `notifications.conf`; o histórico do Super+V não some num erro
-  passageiro nem ao mudar a opção de guardar depois de reiniciar.
-- **Menus e Dock:** programas cujo atalho tem espaço no nome (atalhos do
-  Steam, do Wine) abrem pelo menu e pelo Dock; as migrações de menu funcionam
+  passageiro nem ao mudar a opção *Manter o histórico depois de reiniciar o
+  computador*.
+- **Menus e Dock:** programas cujo atalho tem espaço no nome (como os jogos
+  do Steam) abrem pelo menu e pelo Dock; as migrações de menu funcionam
   também num menu salvo pelo WPrefs; *Restaurar volume e música no Dock* usa a
   ordem padrão de cada sessão.
-- **Convive melhor com outros desktops:** o picom do Plasma, XFCE ou GNOME não
-  é mais alterado; a tela de login de reserva só troca o wdm ou o lightdm.
-- **AirPlay:** as portas abrem só para a rede local (não num Wi-Fi público) e
-  *Fechar as portas* as fecha de novo.
-- **Forçar o fechamento** (Ctrl+Alt+Esc) não encerra mais um serviço da sessão
-  no lugar da janela travada.
+- **Convive melhor com outros desktops:** o picom do Plasma e do GNOME não é
+  mais alterado; a tela de login de reserva só troca o wdm ou o lightdm.
+- **AirPlay:** *Configurar rede...* abre as portas só para a rede local em que
+  o computador está, não mais para a internet inteira, e *Fechar as portas* as
+  fecha de novo. Numa rede em que você não confia (Wi-Fi público), feche as
+  portas. Quem as abriu numa versão anterior clica uma vez em *Configurar
+  rede...* ou *Fechar as portas*: a janela do AirPlay avisa.
+- **Forçar o fechamento** encerra o aplicativo Flatpak travado (não o proxy do
+  D-Bus dele), pede para fechar a janela de um programa da sessão e não recusa
+  mais um programa só por ele ter aberto um arquivo com nome da sessão.
 - **Relatar problema** sem IPs nem números de série dos monitores.
-- **Boas-vindas:** desmarcar *Mostrar ao entrar* vale de verdade.
+- **Boas-vindas:** desmarcar *Mostrar ao iniciar o sistema* vale de verdade.
 - **Bandeja do microfone** sem o aviso falso com o bigsound.
 
 <details>
@@ -615,7 +621,7 @@ menos as mudanças do instalador e da lista de programas da ISO.
 | **Sessão X11** | [Window Maker](https://www.windowmaker.org/) 0.96.0 (git `558e67f` + 32 patches), compositor `picom` opcional (*Configurações > Efeitos visuais*). |
 | **Sessão Wayland** | [wlmaker](https://github.com/phkaeser/wlmaker) 0.8 (git `5576886` + 180 patches; os que servem a todos são enviados ao autor) e XWayland para programas X11. |
 | **Login e bloqueio** | wdm (Window Maker Display Manager); bloqueio pelo `xsecurelock` no X11 e `gtklock` no Wayland, com a mesma aparência. |
-| **Componentes próprios** | big-wm 1.1.0 (sessões, temas, menus, integração), wmake-zones 0.5.3, Dock com Abas 0.3.3, big-keyboard 0.3.0, big-wm-display-resolution, cerca de 30 dockapps. |
+| **Componentes próprios** | big-wm 1.2.0 (sessões, temas, menus, integração), wmake-zones 0.5.3, Dock com Abas 0.3.3, big-keyboard 0.3.0, big-wm-display-resolution, cerca de 30 dockapps. |
 | **Drivers** | `big-driver-manager-cli` (do BigLinux): na live e na instalação, conforme a opção do boot (`driver=nonfree` na entrada recomendada, `driver=free` na 2). |
 | **Disco** | Btrfs com subvolumes `@` e `@home` (pontos de restauração), `/boot` dentro da raiz, memória virtual em zram e arquivo de swap (sem partição de swap). |
 | **Segurança** | Firewall `ufw` ligado; repositório `[big-wm]` assinado com a chave `2F36 D64F 633B BA80 052F 4893 4AF5 FC29 61C2 E4AF` (pacote `big-wm-keyring`); `SigLevel = Required`. |
