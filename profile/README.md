@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/big-windowmaker/build-iso/releases"><img src="https://img.shields.io/badge/ISO-Beta%202-2d85c6" alt="ISO Beta 2"></a>
+  <a href="https://github.com/big-windowmaker/build-iso/releases"><img src="https://img.shields.io/badge/ISO-Beta%203-2d85c6" alt="ISO Beta 3"></a>
   <img src="https://img.shields.io/badge/arquitetura-x86__64-555" alt="x86_64">
   <img src="https://img.shields.io/badge/boot-UEFI%20e%20BIOS-2d85c6" alt="UEFI e BIOS">
   <img src="https://img.shields.io/badge/Wayland-experimental-orange" alt="Wayland experimental">
@@ -34,7 +34,7 @@
 </p>
 
 > [!IMPORTANT]
-> **Beta 2 — a segunda versão para testes públicos.** O Big WindowMaker já
+> **Beta 3: a terceira versão para testes públicos.** O Big WindowMaker já
 > serve para o dia a dia na sessão X11, e é isso que a Beta quer confirmar com
 > mais pessoas e mais computadores. Instale num computador com **backup** (ou
 > experimente antes no modo live ou numa máquina virtual) e conte o que
@@ -86,22 +86,22 @@
 
 ## 📥 Baixar a ISO
 
-**Versão atual:** Big WindowMaker **Beta 2** (02/12/2026, kernel 6.18).
+**Versão atual:** Big WindowMaker **Beta 3** (07/12/2026, kernel 6.18).
 
 <p align="center">
-  <a href="https://github.com/big-windowmaker/build-iso/releases/tag/big-windowmaker_BETA2_2026-12-02_k618-r82"><img src="https://img.shields.io/badge/Baixar-Beta%202%20de%2002%2F12%2F2026-2d85c6?style=for-the-badge" alt="Baixar a Beta 2 de 02/12/2026"></a>
+  <a href="https://github.com/big-windowmaker/build-iso/releases/tag/big-windowmaker_BETA3_2026-12-07_k618-r87"><img src="https://img.shields.io/badge/Baixar-Beta%203%20de%2007%2F12%2F2026-2d85c6?style=for-the-badge" alt="Baixar a Beta 3 de 07/12/2026"></a>
 </p>
 
-A ISO tem 4,9 GiB (5,3 GB) e o GitHub limita cada arquivo a 2 GB, por isso ela vem em
+A ISO tem 5,0 GiB (5,3 GB) e o GitHub limita cada arquivo a 2 GB, por isso ela vem em
 **três partes `.7z`**. Baixe as três para a mesma pasta, junto com o
 `SHA256SUMS`:
 
 | Arquivo | Tamanho |
 |---|---|
-| [`big-windowmaker_BETA2_2026-12-02_k618-r82.iso.7z.001`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_BETA2_2026-12-02_k618-r82/big-windowmaker_BETA2_2026-12-02_k618-r82.iso.7z.001) | 2,10 GB |
-| [`big-windowmaker_BETA2_2026-12-02_k618-r82.iso.7z.002`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_BETA2_2026-12-02_k618-r82/big-windowmaker_BETA2_2026-12-02_k618-r82.iso.7z.002) | 2,10 GB |
-| [`big-windowmaker_BETA2_2026-12-02_k618-r82.iso.7z.003`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_BETA2_2026-12-02_k618-r82/big-windowmaker_BETA2_2026-12-02_k618-r82.iso.7z.003) | 1,07 GB |
-| [`SHA256SUMS`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_BETA2_2026-12-02_k618-r82/SHA256SUMS) | somas de verificação |
+| [`big-windowmaker_BETA3_2026-12-07_k618-r87.iso.7z.001`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_BETA3_2026-12-07_k618-r87/big-windowmaker_BETA3_2026-12-07_k618-r87.iso.7z.001) | 2,10 GB |
+| [`big-windowmaker_BETA3_2026-12-07_k618-r87.iso.7z.002`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_BETA3_2026-12-07_k618-r87/big-windowmaker_BETA3_2026-12-07_k618-r87.iso.7z.002) | 2,10 GB |
+| [`big-windowmaker_BETA3_2026-12-07_k618-r87.iso.7z.003`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_BETA3_2026-12-07_k618-r87/big-windowmaker_BETA3_2026-12-07_k618-r87.iso.7z.003) | 1,13 GB |
+| [`SHA256SUMS`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_BETA3_2026-12-07_k618-r87/SHA256SUMS) | somas de verificação |
 
 > [!TIP]
 > As ISOs saem como *pre-release*, e o atalho "latest" do GitHub ignora
@@ -120,7 +120,7 @@ de "o pendrive não dá boot".
 ```sh
 # Arch/Manjaro/BigLinux: sudo pacman -S 7zip   ·   Debian/Ubuntu: sudo apt install 7zip
 sha256sum -c SHA256SUMS --ignore-missing          # confere as três partes
-7z x big-windowmaker_BETA2_2026-12-02_k618-r82.iso.7z.001
+7z x big-windowmaker_BETA3_2026-12-07_k618-r87.iso.7z.001
 sha256sum -c SHA256SUMS --ignore-missing          # agora confere também a .iso
 ```
 
@@ -138,13 +138,13 @@ de novo.
 3. Confira a ISO no PowerShell, na pasta dos arquivos:
 
    ```powershell
-   Get-FileHash .\big-windowmaker_BETA2_2026-12-02_k618-r82.iso -Algorithm SHA256
+   Get-FileHash .\big-windowmaker_BETA3_2026-12-07_k618-r87.iso -Algorithm SHA256
    ```
 
 4. O resultado precisa ser igual a:
 
    ```text
-   A1E5662D2A8443C4D03FB9D7E7E5090F1DC857D920241C76201C653388D917C9
+   D5AF176CD303F66C0C7C8A45F9E743C5F1AD37D7D12F334DBE2A9B231D207BEE
    ```
 
 </details>
@@ -155,14 +155,14 @@ de novo.
 ```sh
 brew install sevenzip
 shasum -a 256 -c SHA256SUMS --ignore-missing
-7zz x big-windowmaker_BETA2_2026-12-02_k618-r82.iso.7z.001
-shasum -a 256 big-windowmaker_BETA2_2026-12-02_k618-r82.iso
+7zz x big-windowmaker_BETA3_2026-12-07_k618-r87.iso.7z.001
+shasum -a 256 big-windowmaker_BETA3_2026-12-07_k618-r87.iso
 ```
 
 </details>
 
 SHA-256 da ISO:
-`a1e5662d2a8443c4d03fb9d7e7e5090f1dc857d920241c76201c653388d917c9`
+`d5af176cd303f66c0c7c8a45f9e743c5f1ad37d7d12f334dbe2a9b231d207bee`
 
 ## 💾 Gravar no pendrive
 
@@ -185,7 +185,7 @@ Use o disco inteiro (`/dev/sdb`), não uma partição (`/dev/sdb1`).
 
 ```sh
 lsblk -o NAME,SIZE,MODEL,TRAN
-sudo dd if=big-windowmaker_BETA2_2026-12-02_k618-r82.iso of=/dev/sdX bs=4M status=progress oflag=sync
+sudo dd if=big-windowmaker_BETA3_2026-12-07_k618-r87.iso of=/dev/sdX bs=4M status=progress oflag=sync
 ```
 
 > [!WARNING]
@@ -492,7 +492,43 @@ sessão Wayland, acrescente `WLR_RENDERER=pixman` ao `/etc/environment` e
 reinicie.
 </details>
 
-## 🆕 Novidades da Beta 2
+## 🆕 Novidades da Beta 3
+
+Desde a Beta 2 (02/12), com a revisão completa da sessão (big-wm 1.2.0). Quem
+já instalou recebe tudo pelo `sudo pacman -Syu`, que também troca o filtro de
+ruído antigo do microfone pelo `bigsound`.
+
+- **Tela de bloqueio mais robusta:** no X11, a tela continua bloqueada se o
+  serviço de inatividade ou o do bloqueio (xss-lock) cair ou for reiniciado;
+  controles virtuais (Sunshine, Steam Input) não mexem mais no bloqueio nem
+  impedem a inatividade; em *Configurações > Tela de bloqueio*, o tema do
+  teclado na tela ganhou a opção **Automático**, o padrão, que segue o modo
+  claro ou escuro.
+- **Notificações e área de transferência:** uma imagem ou arquivo estranho
+  numa notificação não trava mais o servidor; o *Não perturbe* não apaga o que
+  você editou no `notifications.conf`; o histórico do Super+V não some num erro
+  passageiro nem ao mudar a opção *Manter o histórico depois de reiniciar o
+  computador*.
+- **Menus e Dock:** programas cujo atalho tem espaço no nome (como os jogos
+  do Steam) abrem pelo menu e pelo Dock; as migrações de menu funcionam
+  também num menu salvo pelo WPrefs; *Restaurar volume e música no Dock* usa a
+  ordem padrão de cada sessão.
+- **Convive melhor com outros desktops:** o picom do Plasma e do GNOME não é
+  mais alterado; a tela de login de reserva só troca o wdm ou o lightdm.
+- **AirPlay:** *Configurar rede...* abre as portas só para a rede local em que
+  o computador está, não mais para a internet inteira, e *Fechar as portas* as
+  fecha de novo. Numa rede em que você não confia (Wi-Fi público), feche as
+  portas. Quem as abriu numa versão anterior clica uma vez em *Configurar
+  rede...* ou *Fechar as portas*: a janela do AirPlay avisa.
+- **Forçar o fechamento** encerra o aplicativo Flatpak travado (não o proxy do
+  D-Bus dele), pede para fechar a janela de um programa da sessão e não recusa
+  mais um programa só por ele ter aberto um arquivo com nome da sessão.
+- **Relatar problema** sem IPs nem números de série dos monitores.
+- **Boas-vindas:** desmarcar *Mostrar ao iniciar o sistema* vale de verdade.
+- **Bandeja do microfone** sem o aviso falso com o bigsound.
+
+<details>
+<summary><b>Novidades da Beta 2 (02/12)</b></summary>
 
 Desde a Beta 1 (27/11). Quem já instalou recebe tudo pelo `sudo pacman -Syu`,
 menos as mudanças do instalador e da lista de programas da ISO.
@@ -520,6 +556,8 @@ menos as mudanças do instalador e da lista de programas da ISO.
 - **Relatar problema** lista os travamentos pelo nome do programa.
 - **Programas:** Filelight (uso do disco); miniaturas de documentos do
   LibreOffice, EPUB e fotos RAW no Thunar.
+
+</details>
 
 <details>
 <summary><b>Novidades da Beta 1 (27/11)</b></summary>
@@ -583,7 +621,7 @@ menos as mudanças do instalador e da lista de programas da ISO.
 | **Sessão X11** | [Window Maker](https://www.windowmaker.org/) 0.96.0 (git `558e67f` + 32 patches), compositor `picom` opcional (*Configurações > Efeitos visuais*). |
 | **Sessão Wayland** | [wlmaker](https://github.com/phkaeser/wlmaker) 0.8 (git `5576886` + 180 patches; os que servem a todos são enviados ao autor) e XWayland para programas X11. |
 | **Login e bloqueio** | wdm (Window Maker Display Manager); bloqueio pelo `xsecurelock` no X11 e `gtklock` no Wayland, com a mesma aparência. |
-| **Componentes próprios** | big-wm 1.1.0 (sessões, temas, menus, integração), wmake-zones 0.5.3, Dock com Abas 0.3.3, big-keyboard 0.3.0, big-wm-display-resolution, cerca de 30 dockapps. |
+| **Componentes próprios** | big-wm 1.2.0 (sessões, temas, menus, integração), wmake-zones 0.5.3, Dock com Abas 0.3.3, big-keyboard 0.3.0, big-wm-display-resolution, cerca de 30 dockapps. |
 | **Drivers** | `big-driver-manager-cli` (do BigLinux): na live e na instalação, conforme a opção do boot (`driver=nonfree` na entrada recomendada, `driver=free` na 2). |
 | **Disco** | Btrfs com subvolumes `@` e `@home` (pontos de restauração), `/boot` dentro da raiz, memória virtual em zram e arquivo de swap (sem partição de swap). |
 | **Segurança** | Firewall `ufw` ligado; repositório `[big-wm]` assinado com a chave `2F36 D64F 633B BA80 052F 4893 4AF5 FC29 61C2 E4AF` (pacote `big-wm-keyring`); `SigLevel = Required`. |
@@ -661,7 +699,7 @@ stable) and **Wayland** with [wlmaker](https://github.com/phkaeser/wlmaker)
 snap zones and tiling, light and dark themes across GTK, libadwaita and Qt,
 clipboard history, the Orca screen reader (Super+Alt+S), an on-screen
 keyboard and gamepad in English and Portuguese, and a monitor manager, all in
-the NeXTSTEP style. **Beta 2** is the second build for public testing: download
+the NeXTSTEP style. **Beta 3** is the third build for public testing: download
 it from the [build-iso releases](https://github.com/big-windowmaker/build-iso/releases)
 (three `.7z` parts plus `SHA256SUMS`, see [Baixar a ISO](#-baixar-a-iso)),
 try it live or in a virtual machine, and install it with the Calamares
