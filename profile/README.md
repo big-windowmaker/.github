@@ -30,12 +30,12 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/big-windowmaker/.github/main/profile/images/rc1-x11-menu.png" width="100%" alt="Big WindowMaker RC 1 instalado, sessão X11: menu raiz com Aplicativos e Internet abertos, terminal com o fastfetch mostrando Big WindowMaker, Window Maker 0.96.0 e o tema OneStepBack, o Dock à direita com o Relógio e Calendário, a bandeja, o volume, a música, CPU, memória e rede, o Clip à esquerda e o Dock com Abas embaixo">
+  <img src="https://raw.githubusercontent.com/big-windowmaker/.github/main/profile/images/rc1-x11-menu.png" width="100%" alt="Big WindowMaker na sessão X11: menu raiz com Aplicativos e Internet abertos, terminal com o fastfetch mostrando Big WindowMaker, Window Maker 0.96.0 e o tema OneStepBack, o Dock à direita com o Relógio e Calendário, a bandeja, o volume, a música, CPU, memória e rede, o Clip à esquerda e o Dock com Abas embaixo">
 </p>
 
 > [!IMPORTANT]
 > **RC 1: a candidata à versão final.** O Big WindowMaker já serve para o dia
-> a dia na sessão X11, e é isso que o RC 1 quer confirmar com mais pessoas e
+> a dia na sessão X11, e é isso que a RC 1 quer confirmar com mais pessoas e
 > mais computadores. Instale num computador com **backup** (ou
 > experimente antes no modo live ou numa máquina virtual) e conte o que
 > encontrou pelo menu **Sessão > Relatar problema**. O sistema instalado recebe
@@ -65,7 +65,7 @@
 <td width="50%"><img src="https://raw.githubusercontent.com/big-windowmaker/.github/main/profile/images/x11-tema-escuro.png" alt="Modo escuro na sessão X11: terminal com o fastfetch mostrando o tema OneStepBack-Dark e os ícones escuros, o gerenciador de arquivos escuro e o Dock com Abas em cinza-escuro"><br><b>Tema escuro</b> em todos os toolkits (X11)</td>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/big-windowmaker/.github/main/profile/images/rc1-wayland-area-de-trabalho.png" alt="Sessão Wayland (wlmaker): menu raiz com o submenu Aplicativos, terminal com o fastfetch mostrando wlmaker (Wayland), o Dock e o Clip do wlmaker com os mesmos dockapps do X11 e o Dock com Abas embaixo"><br><b>Sessão Wayland</b> com o wlmaker (RC 1)</td>
+<td><img src="https://raw.githubusercontent.com/big-windowmaker/.github/main/profile/images/rc1-wayland-area-de-trabalho.png" alt="Sessão Wayland (wlmaker): menu raiz com o submenu Aplicativos, terminal com o fastfetch mostrando wlmaker (Wayland), o Dock e o Clip do wlmaker com os mesmos dockapps do X11 e o Dock com Abas embaixo"><br><b>Sessão Wayland</b> com o wlmaker</td>
 <td><img src="https://raw.githubusercontent.com/big-windowmaker/.github/main/profile/images/monitores.png" alt="Configurações > Monitores com três monitores desenhados em escala, resolução, frequência, orientação e informações do EDID"><br><b>Monitores</b>: várias telas, perfis e reversão segura</td>
 </tr>
 <tr>
@@ -352,7 +352,7 @@ fica guardada para o próximo login.
 | Ampliar a tela | Ctrl+Alt+roda do mouse |
 | Escolher a zona pelo teclado | Super+Z |
 | Mosaico automático liga/desliga | Super+Shift+Z |
-| Rolagem de janelas liga/desliga | Super+Shift+R |
+| Rolagem de janelas | Super+Shift+R |
 | Mover a janela para a zona ao lado | Super+Ctrl+setas |
 
 Lista completa no [README do big-wm](https://github.com/big-windowmaker/big-wm#-atalhos-de-teclado).
@@ -433,7 +433,7 @@ precisam estar na mesma pasta, com os nomes originais. Rode a verificação do
 <details>
 <summary><b>A sessão Wayland não abre ou fica lenta</b></summary>
 
-O Wayland ainda é experimental no RC 1. Volte para **Big WindowMaker (X11)** na
+O Wayland ainda é experimental na RC 1. Volte para **Big WindowMaker (X11)** na
 lista **Sessão (F2)** da tela de login. Em máquina virtual, ligue a aceleração
 3D ou use o X11. Limites conhecidos do wlmaker 0.8: sem métodos de entrada
 (IME), compartilhamento de tela só com GPU e o Orca sem os comandos da tecla
@@ -499,22 +499,22 @@ sessão Wayland, acrescente `WLR_RENDERER=pixman` ao `/etc/environment` e
 reinicie.
 </details>
 
-## 🆕 Novidades do RC 1
+## 🆕 Novidades da RC 1
 
 Desde a Beta 3 (07/12), com o big-wm 1.3.1. Quem já instalou recebe tudo pelo
 `sudo pacman -Syu`; o Relógio e Calendário toma o lugar do relógio antigo
-(`wmclock`) no Dock no próximo login, e `big-wm-dock-clock --undo` devolve o
-antigo.
+(`wmclock`) no Dock no próximo login, e `/usr/lib/big-wm/big-wm-dock-clock --undo`
+devolve o `wmclock` no login seguinte.
 
 - **Relógio e Calendário** (novo): no Dock das duas sessões, a hora, a data e
   o próximo compromisso. Parar o ponteiro em cima abre a agenda do dia; o
   calendário tem as vistas Dia, Semana, Mês, Ano e Agenda e junta calendários
-  locais, arquivos ICS e contas CalDAV.
+  locais, assinaturas ICS/WebCal e contas CalDAV.
 - **Rolagem contínua no Wayland** (Super+Shift+R, wmake-zones 0.6.1): as
   janelas em colunas numa faixa que rola, visão geral das áreas de trabalho,
   áreas que aparecem conforme o uso, gestos de três e quatro dedos no
   touchpad e, com vários monitores, uma faixa por monitor ou uma só passando
-  por todos. No X11, a Rolagem anda de coluna em coluna.
+  por todos. No X11, a Rolagem continua mostrando só colunas inteiras.
 - **Menu Recentes** no menu raiz: aplicativos abertos por último, os mais
   usados, arquivos e pastas (também em montagens de rede).
 - **Área de transferência** (Super+V): guarda também imagens, arquivos e
@@ -523,16 +523,17 @@ antigo.
   erradas e mostra o nome do teclado traduzido; no Wayland, bloquear fecha o
   menu que estava aberto e o foco fica na tela de bloqueio.
 - **Window Maker 28:** o papel de parede não fica preto no primeiro login nem
-  ao reiniciar o Window Maker; o balão de um dockapp some quando o menu dele abre; o histórico da
-  área de transferência volta ao Dock depois de reiniciar; o balão dos ícones
-  mostra o nome inteiro.
+  ao reiniciar o Window Maker; o balão de um dockapp some quando o menu dele
+  abre; o histórico da área de transferência volta ao Dock depois de
+  reiniciar; o balão dos ícones mostra o nome inteiro.
 - **Sessão Wayland mais estável** (wlmaker -25): ela não cai mais ao abrir um
   menu gerado depois de trocar o tema; os cliques não se perdem ao voltar de
   outra área de trabalho; os dockapps do X11 mantêm a forma.
-- **Correções menores:** fechar o teclado na tela solta as teclas que ficaram
-  presas (big-keyboard 0.3.1); importar ou restaurar as configurações do
-  wmake-zones respeita um arquivo que é link (dotfiles); janelas com
-  atributos próprios mostram o ícone do programa; o sininho não mostra a dica
+- **Correções menores:** o editor do controle na tela tem a barra arrastável
+  e deixa LT, RT, Select e Start à vista (big-keyboard 0.3.1); importar ou
+  restaurar as configurações do wmake-zones respeita um arquivo que é link
+  (dotfiles); o AshyTerm e outros programas com ajustes próprios de janela
+  mostram o próprio ícone, não o cubo genérico; o sininho não mostra a dica
   com a central de notificações aberta.
 
 <details>
@@ -702,7 +703,7 @@ Documentação técnica:
 
 ## 🤝 Contribuir
 
-- **Testar o RC 1** é a contribuição que mais ajuda agora: instale, use por
+- **Testar a RC 1** é a contribuição que mais ajuda agora: instale, use por
   alguns dias e relate o que encontrar (*Sessão > Relatar problema*).
 - **Código:** leia o [guia de contribuição](https://github.com/big-windowmaker/.github/blob/main/CONTRIBUTING.md).
   Correções no Window Maker e no wlmaker também seguem para os projetos originais.
@@ -746,7 +747,7 @@ stable) and **Wayland** with [wlmaker](https://github.com/phkaeser/wlmaker)
 snap zones and tiling, light and dark themes across GTK, libadwaita and Qt,
 clipboard history, the Orca screen reader (Super+Alt+S), an on-screen
 keyboard and gamepad in English and Portuguese, and a monitor manager, all in
-the NeXTSTEP style. **RC 1** is the release candidate for version 1.0: download
+the NeXTSTEP style. **RC 1** is the release candidate for the final release: download
 it from the [build-iso releases](https://github.com/big-windowmaker/build-iso/releases)
 (three `.7z` parts plus `SHA256SUMS`, see [Baixar a ISO](#-baixar-a-iso)),
 try it live or in a virtual machine, and install it with the Calamares
