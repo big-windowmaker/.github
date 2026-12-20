@@ -502,14 +502,16 @@ reinicie.
 ## 🆕 Novidades da RC 2
 
 Desde a RC 1 (13/12), com o big-wm 1.4.0 e o wlmaker `1:0.8.r96.g5576886-29`.
-Quem já instalou recebe tudo pelo `sudo pacman -Syu`.
+Quem já instalou recebe os pacotes novos pelo `sudo pacman -Syu`; a mudança na
+lista de pacotes da ISO vale só para instalações novas.
 
 - **Narrador** (novo): Alt+V lê em voz alta o texto selecionado, nas duas
   sessões, com o BigLinux TTS; Alt+V de novo para a leitura. Também em
   **Configurações**. Quem já usava o Alt+V para outra coisa continua com o
   atalho dele.
 - **Dock e Clip arrastáveis no Wayland**: segure e arraste o Dock ou o Clip,
-  com tudo o que está acoplado, para qualquer lugar e monitor. Soltar um em
+  com tudo o que está acoplado, para qualquer monitor. Como no Window Maker, o
+  Clip fica onde for solto e o Dock vai para o lado mais próximo. Soltar um em
   cima do outro troca os dois de lugar, e os dois lugares ficam guardados
   juntos; a gaveta do Dock abre para o lado oposto ao da borda em que ele está.
 - **Teclado Sun Type 6 USB**: Help, Stop, Again, Props, Undo, Front, Copy,
