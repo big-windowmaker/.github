@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/big-windowmaker/build-iso/releases"><img src="https://img.shields.io/badge/ISO-RC%201-2d85c6" alt="ISO RC 1"></a>
+  <a href="https://github.com/big-windowmaker/build-iso/releases"><img src="https://img.shields.io/badge/ISO-RC%202-2d85c6" alt="ISO RC 2"></a>
   <img src="https://img.shields.io/badge/arquitetura-x86__64-555" alt="x86_64">
   <img src="https://img.shields.io/badge/boot-UEFI%20e%20BIOS-2d85c6" alt="UEFI e BIOS">
   <img src="https://img.shields.io/badge/Wayland-experimental-orange" alt="Wayland experimental">
@@ -34,8 +34,8 @@
 </p>
 
 > [!IMPORTANT]
-> **RC 1: a candidata à versão final.** O Big WindowMaker já serve para o dia
-> a dia na sessão X11, e é isso que a RC 1 quer confirmar com mais pessoas e
+> **RC 2: a candidata à versão final.** O Big WindowMaker já serve para o dia
+> a dia na sessão X11, e é isso que a RC 2 quer confirmar com mais pessoas e
 > mais computadores. Instale num computador com **backup** (ou
 > experimente antes no modo live ou numa máquina virtual) e conte o que
 > encontrou pelo menu **Sessão > Relatar problema**. O sistema instalado recebe
@@ -91,22 +91,22 @@
 
 ## 📥 Baixar a ISO
 
-**Versão atual:** Big WindowMaker **RC 1** (13/12/2026, kernel 6.18).
+**Versão atual:** Big WindowMaker **RC 2** (20/12/2026, kernel 6.18).
 
 <p align="center">
-  <a href="https://github.com/big-windowmaker/build-iso/releases/tag/big-windowmaker_RC1_2026-12-13_k618-r96"><img src="https://img.shields.io/badge/Baixar-RC%201%20de%2013%2F12%2F2026-2d85c6?style=for-the-badge" alt="Baixar a RC 1 de 13/12/2026"></a>
+  <a href="https://github.com/big-windowmaker/build-iso/releases/tag/big-windowmaker_RC2_2026-12-20_k618-r104"><img src="https://img.shields.io/badge/Baixar-RC%202%20de%2020%2F12%2F2026-2d85c6?style=for-the-badge" alt="Baixar a RC 2 de 20/12/2026"></a>
 </p>
 
-A ISO tem 5,0 GiB (5,3 GB) e o GitHub limita cada arquivo a 2 GB, por isso ela vem em
+A ISO tem 5,0 GiB (5,4 GB) e o GitHub limita cada arquivo a 2 GB, por isso ela vem em
 **três partes `.7z`**. Baixe as três para a mesma pasta, junto com o
 `SHA256SUMS`:
 
 | Arquivo | Tamanho |
 |---|---|
-| [`big-windowmaker_RC1_2026-12-13_k618-r96.iso.7z.001`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC1_2026-12-13_k618-r96/big-windowmaker_RC1_2026-12-13_k618-r96.iso.7z.001) | 2,10 GB |
-| [`big-windowmaker_RC1_2026-12-13_k618-r96.iso.7z.002`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC1_2026-12-13_k618-r96/big-windowmaker_RC1_2026-12-13_k618-r96.iso.7z.002) | 2,10 GB |
-| [`big-windowmaker_RC1_2026-12-13_k618-r96.iso.7z.003`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC1_2026-12-13_k618-r96/big-windowmaker_RC1_2026-12-13_k618-r96.iso.7z.003) | 1,14 GB |
-| [`SHA256SUMS`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC1_2026-12-13_k618-r96/SHA256SUMS) | somas de verificação |
+| [`big-windowmaker_RC2_2026-12-20_k618-r104.iso.7z.001`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC2_2026-12-20_k618-r104/big-windowmaker_RC2_2026-12-20_k618-r104.iso.7z.001) | 2,10 GB |
+| [`big-windowmaker_RC2_2026-12-20_k618-r104.iso.7z.002`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC2_2026-12-20_k618-r104/big-windowmaker_RC2_2026-12-20_k618-r104.iso.7z.002) | 2,10 GB |
+| [`big-windowmaker_RC2_2026-12-20_k618-r104.iso.7z.003`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC2_2026-12-20_k618-r104/big-windowmaker_RC2_2026-12-20_k618-r104.iso.7z.003) | 1,18 GB |
+| [`SHA256SUMS`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC2_2026-12-20_k618-r104/SHA256SUMS) | somas de verificação |
 
 > [!TIP]
 > As ISOs saem como *pre-release*, e o atalho "latest" do GitHub ignora
@@ -125,7 +125,7 @@ de "o pendrive não dá boot".
 ```sh
 # Arch/Manjaro/BigLinux: sudo pacman -S 7zip   ·   Debian/Ubuntu: sudo apt install 7zip
 grep '\.7z\.' SHA256SUMS | sha256sum -c         # confere as três partes; falha se faltar uma
-7z x big-windowmaker_RC1_2026-12-13_k618-r96.iso.7z.001
+7z x big-windowmaker_RC2_2026-12-20_k618-r104.iso.7z.001
 grep '\.iso$' SHA256SUMS | sha256sum -c          # confere a .iso
 ```
 
@@ -143,13 +143,13 @@ de novo.
 3. Confira a ISO no PowerShell, na pasta dos arquivos:
 
    ```powershell
-   Get-FileHash .\big-windowmaker_RC1_2026-12-13_k618-r96.iso -Algorithm SHA256
+   Get-FileHash .\big-windowmaker_RC2_2026-12-20_k618-r104.iso -Algorithm SHA256
    ```
 
 4. O resultado precisa ser igual a:
 
    ```text
-   1D7471E83B6D8404943C1B6D671176E7D1A81B50C23B0048ACCA9E0AE78ACABB
+   31E2A61256A5627480174D7070D620D362C205C9F074B19AFC5284A6CAD792C6
    ```
 
 </details>
@@ -160,14 +160,14 @@ de novo.
 ```sh
 brew install sevenzip
 grep '\.7z\.' SHA256SUMS | shasum -a 256 -c
-7zz x big-windowmaker_RC1_2026-12-13_k618-r96.iso.7z.001
-shasum -a 256 big-windowmaker_RC1_2026-12-13_k618-r96.iso
+7zz x big-windowmaker_RC2_2026-12-20_k618-r104.iso.7z.001
+shasum -a 256 big-windowmaker_RC2_2026-12-20_k618-r104.iso
 ```
 
 </details>
 
 SHA-256 da ISO:
-`1d7471e83b6d8404943c1b6d671176e7d1a81b50c23b0048acca9e0ae78acabb`
+`31e2a61256a5627480174d7070d620d362c205c9f074b19afc5284a6cad792c6`
 
 ## 💾 Gravar no pendrive
 
@@ -190,7 +190,7 @@ Use o disco inteiro (`/dev/sdb`), não uma partição (`/dev/sdb1`).
 
 ```sh
 lsblk -o NAME,SIZE,MODEL,TRAN
-sudo dd if=big-windowmaker_RC1_2026-12-13_k618-r96.iso of=/dev/sdX bs=4M status=progress oflag=sync
+sudo dd if=big-windowmaker_RC2_2026-12-20_k618-r104.iso of=/dev/sdX bs=4M status=progress oflag=sync
 ```
 
 > [!WARNING]
@@ -433,7 +433,7 @@ precisam estar na mesma pasta, com os nomes originais. Rode a verificação do
 <details>
 <summary><b>A sessão Wayland não abre ou fica lenta</b></summary>
 
-O Wayland ainda é experimental na RC 1. Volte para **Big WindowMaker (X11)** na
+O Wayland ainda é experimental na RC 2. Volte para **Big WindowMaker (X11)** na
 lista **Sessão (F2)** da tela de login. Em máquina virtual, ligue a aceleração
 3D ou use o X11. Limites conhecidos do wlmaker 0.8: sem métodos de entrada
 (IME), compartilhamento de tela só com GPU e o Orca sem os comandos da tecla
@@ -498,6 +498,32 @@ padrão travava a GPU ("GPU HANG" no `journalctl -k`). Se ainda travar na
 sessão Wayland, acrescente `WLR_RENDERER=pixman` ao `/etc/environment` e
 reinicie.
 </details>
+
+## 🆕 Novidades da RC 2
+
+Desde a RC 1 (13/12), com o big-wm 1.4.0 e o wlmaker `1:0.8.r96.g5576886-29`.
+Quem já instalou recebe os pacotes novos pelo `sudo pacman -Syu`; a mudança na
+lista de pacotes da ISO vale só para instalações novas.
+
+- **Narrador** (novo): Alt+V lê em voz alta o texto selecionado, nas duas
+  sessões, com o BigLinux TTS; Alt+V de novo para a leitura. Também em
+  **Configurações**. Quem já usava o Alt+V para outra coisa continua com o
+  atalho dele.
+- **Dock e Clip arrastáveis no Wayland**: segure e arraste o Dock ou o Clip,
+  com tudo o que está acoplado, para qualquer monitor. Como no Window Maker, o
+  Clip fica onde for solto e o Dock vai para o lado mais próximo. Soltar um em
+  cima do outro troca os dois de lugar, e os dois lugares ficam guardados
+  juntos; a gaveta do Dock abre para o lado oposto ao da borda em que ele está.
+- **Teclado Sun Type 6 USB**: Help, Stop, Again, Props, Undo, Front, Copy,
+  Open, Paste, Find e Cut fazem a ação do aplicativo em foco, e a lua bloqueia
+  a tela em vez de desligar o computador (pacote opcional `big-wm-sun-type6`,
+  que a sessão oferece quando o teclado é conectado). As teclas de volume e
+  brilho de qualquer teclado mostram o valor na tela.
+- **Sessão protegida de testes**: um compositor de teste ou aninhado do mesmo
+  usuário (wlmaker sem monitor, Xephyr) não toma nem encerra mais o Dock, a
+  bandeja, as notificações e o bloqueio da sessão em uso.
+- **ISO**: o `zensu`, que saiu dos repositórios, não faz mais parte da lista
+  de pacotes.
 
 ## 🆕 Novidades da RC 1
 
@@ -699,11 +725,12 @@ Documentação técnica:
 | [biglinux-livecd](https://github.com/big-windowmaker/biglinux-livecd) | Sessão live e integração com o instalador | |
 | [wmaker](https://github.com/big-windowmaker/wmaker) | Fork do [Window Maker](https://www.windowmaker.org/) para correções enviadas ao upstream | |
 | [wlmaker](https://github.com/big-windowmaker/wlmaker) | Fork do [wlmaker](https://github.com/phkaeser/wlmaker) para correções enviadas ao upstream | |
+| [keyboard-sun-microsystem-model-type-6](https://github.com/big-windowmaker/keyboard-sun-microsystem-model-type-6) | Teclado Sun Type 6 USB: a lua bloqueia a tela em vez de desligar, Copy, Paste, Undo e as outras teclas especiais (X11 e Wayland) | [![CI](https://github.com/big-windowmaker/keyboard-sun-microsystem-model-type-6/actions/workflows/ci.yml/badge.svg)](https://github.com/big-windowmaker/keyboard-sun-microsystem-model-type-6/actions/workflows/ci.yml) |
 | [.github](https://github.com/big-windowmaker/.github) | Este perfil, decisões de arquitetura e planejamento | |
 
 ## 🤝 Contribuir
 
-- **Testar a RC 1** é a contribuição que mais ajuda agora: instale, use por
+- **Testar a RC 2** é a contribuição que mais ajuda agora: instale, use por
   alguns dias e relate o que encontrar (*Sessão > Relatar problema*).
 - **Código:** leia o [guia de contribuição](https://github.com/big-windowmaker/.github/blob/main/CONTRIBUTING.md).
   Correções no Window Maker e no wlmaker também seguem para os projetos originais.
@@ -747,7 +774,7 @@ stable) and **Wayland** with [wlmaker](https://github.com/phkaeser/wlmaker)
 snap zones and tiling, light and dark themes across GTK, libadwaita and Qt,
 clipboard history, the Orca screen reader (Super+Alt+S), an on-screen
 keyboard and gamepad in English and Portuguese, and a monitor manager, all in
-the NeXTSTEP style. **RC 1** is the release candidate for the final release: download
+the NeXTSTEP style. **RC 2** is the release candidate for the final release: download
 it from the [build-iso releases](https://github.com/big-windowmaker/build-iso/releases)
 (three `.7z` parts plus `SHA256SUMS`, see [Baixar a ISO](#-baixar-a-iso)),
 try it live or in a virtual machine, and install it with the Calamares
