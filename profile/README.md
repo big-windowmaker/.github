@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/big-windowmaker/build-iso/releases"><img src="https://img.shields.io/badge/ISO-RC%201-2d85c6" alt="ISO RC 1"></a>
+  <a href="https://github.com/big-windowmaker/build-iso/releases"><img src="https://img.shields.io/badge/ISO-RC%202-2d85c6" alt="ISO RC 2"></a>
   <img src="https://img.shields.io/badge/arquitetura-x86__64-555" alt="x86_64">
   <img src="https://img.shields.io/badge/boot-UEFI%20e%20BIOS-2d85c6" alt="UEFI e BIOS">
   <img src="https://img.shields.io/badge/Wayland-experimental-orange" alt="Wayland experimental">
@@ -34,8 +34,8 @@
 </p>
 
 > [!IMPORTANT]
-> **RC 1: a candidata à versão final.** O Big WindowMaker já serve para o dia
-> a dia na sessão X11, e é isso que a RC 1 quer confirmar com mais pessoas e
+> **RC 2: a candidata à versão final.** O Big WindowMaker já serve para o dia
+> a dia na sessão X11, e é isso que a RC 2 quer confirmar com mais pessoas e
 > mais computadores. Instale num computador com **backup** (ou
 > experimente antes no modo live ou numa máquina virtual) e conte o que
 > encontrou pelo menu **Sessão > Relatar problema**. O sistema instalado recebe
@@ -433,7 +433,7 @@ precisam estar na mesma pasta, com os nomes originais. Rode a verificação do
 <details>
 <summary><b>A sessão Wayland não abre ou fica lenta</b></summary>
 
-O Wayland ainda é experimental na RC 1. Volte para **Big WindowMaker (X11)** na
+O Wayland ainda é experimental na RC 2. Volte para **Big WindowMaker (X11)** na
 lista **Sessão (F2)** da tela de login. Em máquina virtual, ligue a aceleração
 3D ou use o X11. Limites conhecidos do wlmaker 0.8: sem métodos de entrada
 (IME), compartilhamento de tela só com GPU e o Orca sem os comandos da tecla
@@ -498,6 +498,25 @@ padrão travava a GPU ("GPU HANG" no `journalctl -k`). Se ainda travar na
 sessão Wayland, acrescente `WLR_RENDERER=pixman` ao `/etc/environment` e
 reinicie.
 </details>
+
+## 🆕 Novidades da RC 2
+
+Desde a RC 1 (13/12), com o big-wm 1.4.0 e o wlmaker `1:0.8.r96.g5576886-28`.
+Quem já instalou recebe tudo pelo `sudo pacman -Syu`.
+
+- **Narrador** (novo): Alt+V lê em voz alta o texto selecionado, nas duas
+  sessões, com o BigLinux TTS; Alt+V de novo para a leitura. Também em
+  **Configurações**. Quem já usava o Alt+V para outra coisa continua com o
+  atalho dele.
+- **Dock e Clip arrastáveis no Wayland**: segure e arraste o Dock ou o Clip,
+  com tudo o que está acoplado, para qualquer lugar e monitor. Soltar um em
+  cima do outro troca os dois de lugar, e os dois lugares ficam guardados
+  juntos; a gaveta do Dock abre para o lado oposto ao da borda em que ele está.
+- **Sessão protegida de testes**: um compositor de teste ou aninhado do mesmo
+  usuário (wlmaker sem monitor, Xephyr) não toma nem encerra mais o Dock, a
+  bandeja, as notificações e o bloqueio da sessão em uso.
+- **ISO**: o `zensu`, que saiu dos repositórios, não faz mais parte da lista
+  de pacotes.
 
 ## 🆕 Novidades da RC 1
 
@@ -699,11 +718,12 @@ Documentação técnica:
 | [biglinux-livecd](https://github.com/big-windowmaker/biglinux-livecd) | Sessão live e integração com o instalador | |
 | [wmaker](https://github.com/big-windowmaker/wmaker) | Fork do [Window Maker](https://www.windowmaker.org/) para correções enviadas ao upstream | |
 | [wlmaker](https://github.com/big-windowmaker/wlmaker) | Fork do [wlmaker](https://github.com/phkaeser/wlmaker) para correções enviadas ao upstream | |
+| [keyboard-sun-microsystem-model-type-6](https://github.com/big-windowmaker/keyboard-sun-microsystem-model-type-6) | Teclado Sun Type 6 USB: a lua bloqueia a tela em vez de desligar, Copy, Paste, Undo e as outras teclas especiais (X11 e Wayland) | [![CI](https://github.com/big-windowmaker/keyboard-sun-microsystem-model-type-6/actions/workflows/ci.yml/badge.svg)](https://github.com/big-windowmaker/keyboard-sun-microsystem-model-type-6/actions/workflows/ci.yml) |
 | [.github](https://github.com/big-windowmaker/.github) | Este perfil, decisões de arquitetura e planejamento | |
 
 ## 🤝 Contribuir
 
-- **Testar a RC 1** é a contribuição que mais ajuda agora: instale, use por
+- **Testar a RC 2** é a contribuição que mais ajuda agora: instale, use por
   alguns dias e relate o que encontrar (*Sessão > Relatar problema*).
 - **Código:** leia o [guia de contribuição](https://github.com/big-windowmaker/.github/blob/main/CONTRIBUTING.md).
   Correções no Window Maker e no wlmaker também seguem para os projetos originais.
@@ -747,7 +767,7 @@ stable) and **Wayland** with [wlmaker](https://github.com/phkaeser/wlmaker)
 snap zones and tiling, light and dark themes across GTK, libadwaita and Qt,
 clipboard history, the Orca screen reader (Super+Alt+S), an on-screen
 keyboard and gamepad in English and Portuguese, and a monitor manager, all in
-the NeXTSTEP style. **RC 1** is the release candidate for the final release: download
+the NeXTSTEP style. **RC 2** is the release candidate for the final release: download
 it from the [build-iso releases](https://github.com/big-windowmaker/build-iso/releases)
 (three `.7z` parts plus `SHA256SUMS`, see [Baixar a ISO](#-baixar-a-iso)),
 try it live or in a virtual machine, and install it with the Calamares
