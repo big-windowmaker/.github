@@ -501,7 +501,7 @@ reinicie.
 
 ## 🆕 Novidades da RC 2
 
-Desde a RC 1 (13/12), com o big-wm 1.4.0 e o wlmaker `1:0.8.r96.g5576886-28`.
+Desde a RC 1 (13/12), com o big-wm 1.4.0 e o wlmaker `1:0.8.r96.g5576886-29`.
 Quem já instalou recebe tudo pelo `sudo pacman -Syu`.
 
 - **Narrador** (novo): Alt+V lê em voz alta o texto selecionado, nas duas
@@ -512,6 +512,11 @@ Quem já instalou recebe tudo pelo `sudo pacman -Syu`.
   com tudo o que está acoplado, para qualquer lugar e monitor. Soltar um em
   cima do outro troca os dois de lugar, e os dois lugares ficam guardados
   juntos; a gaveta do Dock abre para o lado oposto ao da borda em que ele está.
+- **Teclado Sun Type 6 USB**: Help, Stop, Again, Props, Undo, Front, Copy,
+  Open, Paste, Find e Cut fazem a ação do aplicativo em foco, e a lua bloqueia
+  a tela em vez de desligar o computador (pacote opcional `big-wm-sun-type6`,
+  que a sessão oferece quando o teclado é conectado). As teclas de volume e
+  brilho de qualquer teclado mostram o valor na tela.
 - **Sessão protegida de testes**: um compositor de teste ou aninhado do mesmo
   usuário (wlmaker sem monitor, Xephyr) não toma nem encerra mais o Dock, a
   bandeja, as notificações e o bloqueio da sessão em uso.
