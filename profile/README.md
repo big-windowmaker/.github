@@ -91,22 +91,22 @@
 
 ## 📥 Baixar a ISO
 
-**Versão atual:** Big WindowMaker **RC 1** (13/12/2026, kernel 6.18).
+**Versão atual:** Big WindowMaker **RC 2** (20/12/2026, kernel 6.18).
 
 <p align="center">
-  <a href="https://github.com/big-windowmaker/build-iso/releases/tag/big-windowmaker_RC1_2026-12-13_k618-r96"><img src="https://img.shields.io/badge/Baixar-RC%201%20de%2013%2F12%2F2026-2d85c6?style=for-the-badge" alt="Baixar a RC 1 de 13/12/2026"></a>
+  <a href="https://github.com/big-windowmaker/build-iso/releases/tag/big-windowmaker_RC2_2026-12-20_k618-r104"><img src="https://img.shields.io/badge/Baixar-RC%202%20de%2020%2F12%2F2026-2d85c6?style=for-the-badge" alt="Baixar a RC 2 de 20/12/2026"></a>
 </p>
 
-A ISO tem 5,0 GiB (5,3 GB) e o GitHub limita cada arquivo a 2 GB, por isso ela vem em
+A ISO tem 5,0 GiB (5,4 GB) e o GitHub limita cada arquivo a 2 GB, por isso ela vem em
 **três partes `.7z`**. Baixe as três para a mesma pasta, junto com o
 `SHA256SUMS`:
 
 | Arquivo | Tamanho |
 |---|---|
-| [`big-windowmaker_RC1_2026-12-13_k618-r96.iso.7z.001`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC1_2026-12-13_k618-r96/big-windowmaker_RC1_2026-12-13_k618-r96.iso.7z.001) | 2,10 GB |
-| [`big-windowmaker_RC1_2026-12-13_k618-r96.iso.7z.002`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC1_2026-12-13_k618-r96/big-windowmaker_RC1_2026-12-13_k618-r96.iso.7z.002) | 2,10 GB |
-| [`big-windowmaker_RC1_2026-12-13_k618-r96.iso.7z.003`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC1_2026-12-13_k618-r96/big-windowmaker_RC1_2026-12-13_k618-r96.iso.7z.003) | 1,14 GB |
-| [`SHA256SUMS`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC1_2026-12-13_k618-r96/SHA256SUMS) | somas de verificação |
+| [`big-windowmaker_RC2_2026-12-20_k618-r104.iso.7z.001`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC2_2026-12-20_k618-r104/big-windowmaker_RC2_2026-12-20_k618-r104.iso.7z.001) | 2,10 GB |
+| [`big-windowmaker_RC2_2026-12-20_k618-r104.iso.7z.002`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC2_2026-12-20_k618-r104/big-windowmaker_RC2_2026-12-20_k618-r104.iso.7z.002) | 2,10 GB |
+| [`big-windowmaker_RC2_2026-12-20_k618-r104.iso.7z.003`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC2_2026-12-20_k618-r104/big-windowmaker_RC2_2026-12-20_k618-r104.iso.7z.003) | 1,18 GB |
+| [`SHA256SUMS`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC2_2026-12-20_k618-r104/SHA256SUMS) | somas de verificação |
 
 > [!TIP]
 > As ISOs saem como *pre-release*, e o atalho "latest" do GitHub ignora
@@ -125,7 +125,7 @@ de "o pendrive não dá boot".
 ```sh
 # Arch/Manjaro/BigLinux: sudo pacman -S 7zip   ·   Debian/Ubuntu: sudo apt install 7zip
 grep '\.7z\.' SHA256SUMS | sha256sum -c         # confere as três partes; falha se faltar uma
-7z x big-windowmaker_RC1_2026-12-13_k618-r96.iso.7z.001
+7z x big-windowmaker_RC2_2026-12-20_k618-r104.iso.7z.001
 grep '\.iso$' SHA256SUMS | sha256sum -c          # confere a .iso
 ```
 
@@ -143,13 +143,13 @@ de novo.
 3. Confira a ISO no PowerShell, na pasta dos arquivos:
 
    ```powershell
-   Get-FileHash .\big-windowmaker_RC1_2026-12-13_k618-r96.iso -Algorithm SHA256
+   Get-FileHash .\big-windowmaker_RC2_2026-12-20_k618-r104.iso -Algorithm SHA256
    ```
 
 4. O resultado precisa ser igual a:
 
    ```text
-   1D7471E83B6D8404943C1B6D671176E7D1A81B50C23B0048ACCA9E0AE78ACABB
+   31E2A61256A5627480174D7070D620D362C205C9F074B19AFC5284A6CAD792C6
    ```
 
 </details>
@@ -160,14 +160,14 @@ de novo.
 ```sh
 brew install sevenzip
 grep '\.7z\.' SHA256SUMS | shasum -a 256 -c
-7zz x big-windowmaker_RC1_2026-12-13_k618-r96.iso.7z.001
-shasum -a 256 big-windowmaker_RC1_2026-12-13_k618-r96.iso
+7zz x big-windowmaker_RC2_2026-12-20_k618-r104.iso.7z.001
+shasum -a 256 big-windowmaker_RC2_2026-12-20_k618-r104.iso
 ```
 
 </details>
 
 SHA-256 da ISO:
-`1d7471e83b6d8404943c1b6d671176e7d1a81b50c23b0048acca9e0ae78acabb`
+`31e2a61256a5627480174d7070d620d362c205c9f074b19afc5284a6cad792c6`
 
 ## 💾 Gravar no pendrive
 
@@ -190,7 +190,7 @@ Use o disco inteiro (`/dev/sdb`), não uma partição (`/dev/sdb1`).
 
 ```sh
 lsblk -o NAME,SIZE,MODEL,TRAN
-sudo dd if=big-windowmaker_RC1_2026-12-13_k618-r96.iso of=/dev/sdX bs=4M status=progress oflag=sync
+sudo dd if=big-windowmaker_RC2_2026-12-20_k618-r104.iso of=/dev/sdX bs=4M status=progress oflag=sync
 ```
 
 > [!WARNING]
