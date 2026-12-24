@@ -514,7 +514,7 @@ reinicie.
 
 ## 🆕 Novidades da RC 3
 
-Desde a RC 2 (20/12). Quem já instalou recebe tudo pelo `sudo pacman -Syu`.
+Desde a RC 2 (20/12), com o big-wm 1.4.1. Quem já instalou recebe tudo pelo `sudo pacman -Syu`.
 
 - **Recuperação do sistema** (nova no Big WindowMaker): a sessão da tela de
   login agora conhece o Window Maker e o wlmaker. Conserta o que impede cada
@@ -530,6 +530,8 @@ Desde a RC 2 (20/12). Quem já instalou recebe tudo pelo `sudo pacman -Syu`.
   relógio do computador.
 - **`labwc` corrigido** (0.20.3-2.1): janelas de programas do X11 que às vezes
   não apareciam na recuperação voltaram a aparecer.
+- **Gerenciador de arquivos** (Thunar 4.21.9): arrastar arquivos para programas
+  isolados, como os Flatpaks, e as correções das ações personalizadas.
 
 ## 🆕 Novidades da RC 2
 
@@ -726,7 +728,7 @@ menos as mudanças do instalador e da lista de programas da ISO.
 | **Sessão X11** | [Window Maker](https://www.windowmaker.org/) 0.96.0 (git `558e67f` + 40 patches), compositor `picom` opcional (*Configurações > Efeitos visuais*). |
 | **Sessão Wayland** | [wlmaker](https://github.com/phkaeser/wlmaker) 0.8 (git `5576886` + 225 patches; os que servem a todos são enviados ao autor) e XWayland para programas X11. |
 | **Login e bloqueio** | wdm (Window Maker Display Manager); bloqueio pelo `xsecurelock` no X11 e `gtklock` no Wayland, com a mesma aparência. |
-| **Componentes próprios** | big-wm 1.4.0 (sessões, temas, menus, integração), wmake-zones 0.6.1, Relógio e Calendário 0.3.0, Dock com Abas 0.4.2, big-recovery, big-keyboard 0.3.1, big-wm-display-resolution, cerca de 30 dockapps. |
+| **Componentes próprios** | big-wm 1.4.1 (sessões, temas, menus, integração), wmake-zones 0.6.1, Relógio e Calendário 0.3.0, Dock com Abas 0.4.2, big-recovery, big-keyboard 0.3.1, big-wm-display-resolution, cerca de 30 dockapps. |
 | **Drivers** | `big-driver-manager-cli` (do BigLinux): na live e na instalação, conforme a opção do boot (`driver=nonfree` na entrada recomendada, `driver=free` na 2). |
 | **Disco** | Btrfs com subvolumes `@` e `@home` (pontos de restauração), `/boot` dentro da raiz, memória virtual em zram e arquivo de swap (sem partição de swap). |
 | **Segurança** | Firewall `ufw` ligado; repositório `[big-wm]` assinado com a chave `2F36 D64F 633B BA80 052F 4893 4AF5 FC29 61C2 E4AF` (pacote `big-wm-keyring`); `SigLevel = Required`. |
