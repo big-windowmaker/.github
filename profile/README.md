@@ -426,8 +426,8 @@ boot options and hardware fixes**. Com placas NVIDIA, prefira a sessão X11.
 <details>
 <summary><b>A área de trabalho não abre depois do login</b></summary>
 
-Na tela de login, aperte **F2**, escolha **Recuperação do sistema** e entre com
-a sua senha. Ela mostra o que está errado, na ordem em que convém consertar, e
+Na tela de login, aperte **F2** até aparecer **Recuperação do sistema** (ou
+escolha na lista **Sessão**) e entre com a sua senha. Ela mostra o que está errado, na ordem em que convém consertar, e
 abre a página de cada conserto: a tela, a área de trabalho, voltar a um ponto
 de restauração ou pedir ajuda. **Voltar ao login** sai dela, e o login volta a
 oferecer a sessão que você usava.
@@ -516,11 +516,11 @@ reinicie.
 
 Desde a RC 2 (20/12), com o big-wm 1.4.1. Quem já instalou recebe tudo pelo `sudo pacman -Syu`.
 
-- **Recuperação do sistema** (nova no Big WindowMaker): a sessão da tela de
-  login agora conhece o Window Maker e o wlmaker. Conserta o que impede cada
-  um de abrir, guarda o que troca para você poder desfazer e segue o visual do
-  sistema. Antes, várias ferramentas respondiam "não instalado", porque só as
-  do KDE eram procuradas.
+- **Recuperação do sistema** (refeita para o Big WindowMaker): a sessão da tela
+  de login agora conhece o Window Maker e o wlmaker. Devolve ao padrão a tela, o
+  Dock, o menu e as preferências de cada um, guarda o que troca para você poder
+  desfazer e segue o visual do sistema. Antes, várias ferramentas respondiam
+  "não instalado", porque só as do KDE, do GNOME e do BigDesktop eram procuradas.
 - **Instalação assistida:** se faltar um programa de que a recuperação precisa,
   ela diz qual é e pergunta antes de instalar, sem atualização parcial.
 - **Pontos de restauração e Liberar espaço** com a mesma aparência, e os pontos
@@ -530,7 +530,7 @@ Desde a RC 2 (20/12), com o big-wm 1.4.1. Quem já instalou recebe tudo pelo `su
   relógio do computador.
 - **`labwc` corrigido** (0.20.3-2.1): janelas de programas do X11 que às vezes
   não apareciam na recuperação voltaram a aparecer.
-- **Gerenciador de arquivos** (Thunar 4.21.9): arrastar arquivos para programas
+- **Gerenciador de arquivos** (Thunar 4.21.9+r21): arrastar arquivos para programas
   isolados, como os Flatpaks, e as correções das ações personalizadas.
 
 ## 🆕 Novidades da RC 2
@@ -728,7 +728,7 @@ menos as mudanças do instalador e da lista de programas da ISO.
 | **Sessão X11** | [Window Maker](https://www.windowmaker.org/) 0.96.0 (git `558e67f` + 40 patches), compositor `picom` opcional (*Configurações > Efeitos visuais*). |
 | **Sessão Wayland** | [wlmaker](https://github.com/phkaeser/wlmaker) 0.8 (git `5576886` + 225 patches; os que servem a todos são enviados ao autor) e XWayland para programas X11. |
 | **Login e bloqueio** | wdm (Window Maker Display Manager); bloqueio pelo `xsecurelock` no X11 e `gtklock` no Wayland, com a mesma aparência. |
-| **Componentes próprios** | big-wm 1.4.1 (sessões, temas, menus, integração), wmake-zones 0.6.1, Relógio e Calendário 0.3.0, Dock com Abas 0.4.2, big-recovery, big-keyboard 0.3.1, big-wm-display-resolution, cerca de 30 dockapps. |
+| **Componentes próprios** | big-wm 1.4.1 (sessões, temas, menus, integração), wmake-zones 0.6.1, Relógio e Calendário 0.3.0, Dock com Abas 0.4.2, big-recovery (do BigLinux, adaptado), big-keyboard 0.3.1, big-wm-display-resolution, cerca de 30 dockapps. |
 | **Drivers** | `big-driver-manager-cli` (do BigLinux): na live e na instalação, conforme a opção do boot (`driver=nonfree` na entrada recomendada, `driver=free` na 2). |
 | **Disco** | Btrfs com subvolumes `@` e `@home` (pontos de restauração), `/boot` dentro da raiz, memória virtual em zram e arquivo de swap (sem partição de swap). |
 | **Segurança** | Firewall `ufw` ligado; repositório `[big-wm]` assinado com a chave `2F36 D64F 633B BA80 052F 4893 4AF5 FC29 61C2 E4AF` (pacote `big-wm-keyring`); `SigLevel = Required`. |
@@ -753,7 +753,7 @@ Documentação técnica:
 | [tabbed-dock](https://github.com/big-windowmaker/tabbed-dock) | Dock horizontal com abas e o controlador no Dock (X11 e Wayland) | [![CI](https://github.com/big-windowmaker/tabbed-dock/actions/workflows/ci.yml/badge.svg)](https://github.com/big-windowmaker/tabbed-dock/actions/workflows/ci.yml) |
 | [big-wm-clock-calendar](https://github.com/big-windowmaker/big-wm-clock-calendar) | Relógio e Calendário: dockapp com hora, data e próximo compromisso, e agenda com calendários locais, ICS e CalDAV | [![CI](https://github.com/big-windowmaker/big-wm-clock-calendar/actions/workflows/ci.yml/badge.svg)](https://github.com/big-windowmaker/big-wm-clock-calendar/actions/workflows/ci.yml) |
 | [wmake-zones](https://github.com/big-windowmaker/wmake-zones) | Zonas de encaixe, mosaico e Rolagem de janelas (X11 e Wayland) | [![CI](https://github.com/big-windowmaker/wmake-zones/actions/workflows/ci.yml/badge.svg)](https://github.com/big-windowmaker/wmake-zones/actions/workflows/ci.yml) |
-| [big-recovery](https://github.com/big-windowmaker/big-recovery) | Recuperação do sistema, pontos de restauração e liberação de espaço | [![CI](https://github.com/big-windowmaker/big-recovery/actions/workflows/ci.yml/badge.svg)](https://github.com/big-windowmaker/big-recovery/actions/workflows/ci.yml) |
+| [big-recovery](https://github.com/big-windowmaker/big-recovery) | Fork do [big-recovery](https://github.com/biglinux/big-recovery) do BigLinux: recuperação do sistema, pontos de restauração e liberação de espaço | [![CI](https://github.com/big-windowmaker/big-recovery/actions/workflows/ci.yml/badge.svg)](https://github.com/big-windowmaker/big-recovery/actions/workflows/ci.yml) |
 | [repo](https://github.com/big-windowmaker/repo) | Repositório pacman assinado `[big-wm]` | [![publicar](https://github.com/big-windowmaker/repo/actions/workflows/publicar.yml/badge.svg)](https://github.com/big-windowmaker/repo/actions/workflows/publicar.yml) |
 | [build-iso](https://github.com/big-windowmaker/build-iso) | Geração da ISO, boot em VMs e teste de instalação (BIOS e UEFI) | [![Build ISO](https://github.com/big-windowmaker/build-iso/actions/workflows/build-iso.yml/badge.svg)](https://github.com/big-windowmaker/build-iso/actions/workflows/build-iso.yml) |
 | [iso-profiles](https://github.com/big-windowmaker/iso-profiles) | Perfil da edição `bigcommunity/wmaker` | |
