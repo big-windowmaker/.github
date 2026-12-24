@@ -532,6 +532,7 @@ Desde a RC 2 (20/12), com o big-wm 1.4.1. Quem já instalou recebe tudo pelo `su
   não apareciam na recuperação voltaram a aparecer.
 - **Gerenciador de arquivos** (Thunar 4.21.9+r21): arrastar arquivos para programas
   isolados, como os Flatpaks, e as correções das ações personalizadas.
+- **Notificações:** os balões respondem ao clique mesmo com o disco ocupado.
 
 ## 🆕 Novidades da RC 2
 
