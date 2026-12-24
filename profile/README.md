@@ -34,8 +34,8 @@
 </p>
 
 > [!IMPORTANT]
-> **RC 2: a candidata à versão final.** O Big WindowMaker já serve para o dia
-> a dia na sessão X11, e é isso que a RC 2 quer confirmar com mais pessoas e
+> **RC 3: a candidata à versão final.** O Big WindowMaker já serve para o dia
+> a dia na sessão X11, e é isso que a RC 3 quer confirmar com mais pessoas e
 > mais computadores. Instale num computador com **backup** (ou
 > experimente antes no modo live ou numa máquina virtual) e conte o que
 > encontrou pelo menu **Sessão > Relatar problema**. O sistema instalado recebe
@@ -56,6 +56,7 @@
 | **Dock com Abas** | Uma prateleira horizontal com abas, inspirada no OPENSTEP 4.0 beta, com os aplicativos abertos e os favoritos ([tabbed-dock](https://github.com/big-windowmaker/tabbed-dock)). |
 | **Acessibilidade** | Leitor de tela Orca com **Super+Alt+S**; teclado na tela, digitação pelo controle e controle na tela ([big-keyboard](https://github.com/big-windowmaker/big-keyboard), em português e inglês); lupa com Ctrl+Alt+roda. |
 | **Monitores** | *Configurações > Monitores*: resolução, disposição, perfis e volta automática em 15 s se algo der errado; na aba *Inatividade*, quando bloquear, suspender e (no X11) desligar o monitor ([big-wm-display-resolution](https://github.com/big-windowmaker/big-wm-display-resolution)). |
+| **Recuperação do sistema** | Quando a área de trabalho não abre, a tela de login oferece uma sessão que procura o defeito (disco cheio, sem internet, atualização interrompida, placa de vídeo) e leva ao conserto ([big-recovery](https://github.com/big-windowmaker/big-recovery)). |
 | **Atualizações assinadas** | Os pacotes do Big WindowMaker vêm do repositório `[big-wm]`, assinado e conferido pelo `pacman`; um pacote adulterado é recusado. |
 | **Leve** | A sessão X11 usa cerca de 300 MiB de memória (PSS), e o sistema todo cerca de 950 MiB, cinco minutos depois do login numa máquina de 4 GiB. |
 
@@ -423,6 +424,18 @@ boot options and hardware fixes**. Com placas NVIDIA, prefira a sessão X11.
 </details>
 
 <details>
+<summary><b>A área de trabalho não abre depois do login</b></summary>
+
+Na tela de login, aperte **F2**, escolha **Recuperação do sistema** e entre com
+a sua senha. Ela mostra o que está errado, na ordem em que convém consertar, e
+abre a página de cada conserto: a tela, a área de trabalho, voltar a um ponto
+de restauração ou pedir ajuda. **Voltar ao login** sai dela, e o login volta a
+oferecer a sessão que você usava.
+
+<img src="https://raw.githubusercontent.com/big-windowmaker/.github/main/profile/images/recuperacao-do-sistema.png" width="100%" alt="Recuperação do sistema: a verificação de disco, internet, atualização e placa de vídeo, os quatro problemas mais comuns e as ferramentas">
+</details>
+
+<details>
 <summary><b>O 7-Zip diz que o arquivo está incompleto</b></summary>
 
 Faltou uma das três partes, ou uma delas veio com tamanho errado. As três
@@ -433,7 +446,7 @@ precisam estar na mesma pasta, com os nomes originais. Rode a verificação do
 <details>
 <summary><b>A sessão Wayland não abre ou fica lenta</b></summary>
 
-O Wayland ainda é experimental na RC 2. Volte para **Big WindowMaker (X11)** na
+O Wayland ainda é experimental na RC 3. Volte para **Big WindowMaker (X11)** na
 lista **Sessão (F2)** da tela de login. Em máquina virtual, ligue a aceleração
 3D ou use o X11. Limites conhecidos do wlmaker 0.8: sem métodos de entrada
 (IME), compartilhamento de tela só com GPU e o Orca sem os comandos da tecla
@@ -498,6 +511,25 @@ padrão travava a GPU ("GPU HANG" no `journalctl -k`). Se ainda travar na
 sessão Wayland, acrescente `WLR_RENDERER=pixman` ao `/etc/environment` e
 reinicie.
 </details>
+
+## 🆕 Novidades da RC 3
+
+Desde a RC 2 (20/12). Quem já instalou recebe tudo pelo `sudo pacman -Syu`.
+
+- **Recuperação do sistema** (nova no Big WindowMaker): a sessão da tela de
+  login agora conhece o Window Maker e o wlmaker. Conserta o que impede cada
+  um de abrir, guarda o que troca para você poder desfazer e segue o visual do
+  sistema. Antes, várias ferramentas respondiam "não instalado", porque só as
+  do KDE eram procuradas.
+- **Instalação assistida:** se faltar um programa de que a recuperação precisa,
+  ela diz qual é e pergunta antes de instalar, sem atualização parcial.
+- **Pontos de restauração e Liberar espaço** com a mesma aparência, e os pontos
+  continuam compatíveis com o Timeshift e o Pamac.
+- **Tela de login** (wdm 1.28-19): depois de usar a recuperação, o login volta a
+  oferecer a sua sessão de sempre, e a lembrança dela não depende mais do
+  relógio do computador.
+- **`labwc` corrigido** (0.20.3-2.1): janelas de programas do X11 que às vezes
+  não apareciam na recuperação voltaram a aparecer.
 
 ## 🆕 Novidades da RC 2
 
@@ -691,10 +723,10 @@ menos as mudanças do instalador e da lista de programas da ISO.
 | | |
 |---|---|
 | **Base** | [BigCommunity](https://communitybig.org) (edição `bigcommunity/wmaker`), sobre o BigLinux e o Manjaro; pacotes do ramo *testing* da BigCommunity/BigLinux. Kernel 6.18 LTS. |
-| **Sessão X11** | [Window Maker](https://www.windowmaker.org/) 0.96.0 (git `558e67f` + 38 patches), compositor `picom` opcional (*Configurações > Efeitos visuais*). |
-| **Sessão Wayland** | [wlmaker](https://github.com/phkaeser/wlmaker) 0.8 (git `5576886` + 216 patches; os que servem a todos são enviados ao autor) e XWayland para programas X11. |
+| **Sessão X11** | [Window Maker](https://www.windowmaker.org/) 0.96.0 (git `558e67f` + 40 patches), compositor `picom` opcional (*Configurações > Efeitos visuais*). |
+| **Sessão Wayland** | [wlmaker](https://github.com/phkaeser/wlmaker) 0.8 (git `5576886` + 225 patches; os que servem a todos são enviados ao autor) e XWayland para programas X11. |
 | **Login e bloqueio** | wdm (Window Maker Display Manager); bloqueio pelo `xsecurelock` no X11 e `gtklock` no Wayland, com a mesma aparência. |
-| **Componentes próprios** | big-wm 1.3.1 (sessões, temas, menus, integração), wmake-zones 0.6.1, Relógio e Calendário 0.1.1, Dock com Abas 0.3.3, big-keyboard 0.3.1, big-wm-display-resolution, cerca de 30 dockapps. |
+| **Componentes próprios** | big-wm 1.4.0 (sessões, temas, menus, integração), wmake-zones 0.6.1, Relógio e Calendário 0.3.0, Dock com Abas 0.4.2, big-recovery, big-keyboard 0.3.1, big-wm-display-resolution, cerca de 30 dockapps. |
 | **Drivers** | `big-driver-manager-cli` (do BigLinux): na live e na instalação, conforme a opção do boot (`driver=nonfree` na entrada recomendada, `driver=free` na 2). |
 | **Disco** | Btrfs com subvolumes `@` e `@home` (pontos de restauração), `/boot` dentro da raiz, memória virtual em zram e arquivo de swap (sem partição de swap). |
 | **Segurança** | Firewall `ufw` ligado; repositório `[big-wm]` assinado com a chave `2F36 D64F 633B BA80 052F 4893 4AF5 FC29 61C2 E4AF` (pacote `big-wm-keyring`); `SigLevel = Required`. |
@@ -719,6 +751,7 @@ Documentação técnica:
 | [tabbed-dock](https://github.com/big-windowmaker/tabbed-dock) | Dock horizontal com abas e o controlador no Dock (X11 e Wayland) | [![CI](https://github.com/big-windowmaker/tabbed-dock/actions/workflows/ci.yml/badge.svg)](https://github.com/big-windowmaker/tabbed-dock/actions/workflows/ci.yml) |
 | [big-wm-clock-calendar](https://github.com/big-windowmaker/big-wm-clock-calendar) | Relógio e Calendário: dockapp com hora, data e próximo compromisso, e agenda com calendários locais, ICS e CalDAV | [![CI](https://github.com/big-windowmaker/big-wm-clock-calendar/actions/workflows/ci.yml/badge.svg)](https://github.com/big-windowmaker/big-wm-clock-calendar/actions/workflows/ci.yml) |
 | [wmake-zones](https://github.com/big-windowmaker/wmake-zones) | Zonas de encaixe, mosaico e Rolagem de janelas (X11 e Wayland) | [![CI](https://github.com/big-windowmaker/wmake-zones/actions/workflows/ci.yml/badge.svg)](https://github.com/big-windowmaker/wmake-zones/actions/workflows/ci.yml) |
+| [big-recovery](https://github.com/big-windowmaker/big-recovery) | Recuperação do sistema, pontos de restauração e liberação de espaço | [![CI](https://github.com/big-windowmaker/big-recovery/actions/workflows/ci.yml/badge.svg)](https://github.com/big-windowmaker/big-recovery/actions/workflows/ci.yml) |
 | [repo](https://github.com/big-windowmaker/repo) | Repositório pacman assinado `[big-wm]` | [![publicar](https://github.com/big-windowmaker/repo/actions/workflows/publicar.yml/badge.svg)](https://github.com/big-windowmaker/repo/actions/workflows/publicar.yml) |
 | [build-iso](https://github.com/big-windowmaker/build-iso) | Geração da ISO, boot em VMs e teste de instalação (BIOS e UEFI) | [![Build ISO](https://github.com/big-windowmaker/build-iso/actions/workflows/build-iso.yml/badge.svg)](https://github.com/big-windowmaker/build-iso/actions/workflows/build-iso.yml) |
 | [iso-profiles](https://github.com/big-windowmaker/iso-profiles) | Perfil da edição `bigcommunity/wmaker` | |
@@ -730,7 +763,7 @@ Documentação técnica:
 
 ## 🤝 Contribuir
 
-- **Testar a RC 2** é a contribuição que mais ajuda agora: instale, use por
+- **Testar a RC 3** é a contribuição que mais ajuda agora: instale, use por
   alguns dias e relate o que encontrar (*Sessão > Relatar problema*).
 - **Código:** leia o [guia de contribuição](https://github.com/big-windowmaker/.github/blob/main/CONTRIBUTING.md).
   Correções no Window Maker e no wlmaker também seguem para os projetos originais.
@@ -774,7 +807,7 @@ stable) and **Wayland** with [wlmaker](https://github.com/phkaeser/wlmaker)
 snap zones and tiling, light and dark themes across GTK, libadwaita and Qt,
 clipboard history, the Orca screen reader (Super+Alt+S), an on-screen
 keyboard and gamepad in English and Portuguese, and a monitor manager, all in
-the NeXTSTEP style. **RC 2** is the release candidate for the final release: download
+the NeXTSTEP style. **RC 3** is the release candidate for the final release: download
 it from the [build-iso releases](https://github.com/big-windowmaker/build-iso/releases)
 (three `.7z` parts plus `SHA256SUMS`, see [Baixar a ISO](#-baixar-a-iso)),
 try it live or in a virtual machine, and install it with the Calamares
