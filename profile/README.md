@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/big-windowmaker/build-iso/releases"><img src="https://img.shields.io/badge/ISO-RC%202-2d85c6" alt="ISO RC 2"></a>
+  <a href="https://github.com/big-windowmaker/build-iso/releases"><img src="https://img.shields.io/badge/ISO-RC%203-2d85c6" alt="ISO RC 3"></a>
   <img src="https://img.shields.io/badge/arquitetura-x86__64-555" alt="x86_64">
   <img src="https://img.shields.io/badge/boot-UEFI%20e%20BIOS-2d85c6" alt="UEFI e BIOS">
   <img src="https://img.shields.io/badge/Wayland-experimental-orange" alt="Wayland experimental">
@@ -34,8 +34,8 @@
 </p>
 
 > [!IMPORTANT]
-> **RC 2: a candidata à versão final.** O Big WindowMaker já serve para o dia
-> a dia na sessão X11, e é isso que a RC 2 quer confirmar com mais pessoas e
+> **RC 3: a candidata à versão final.** O Big WindowMaker já serve para o dia
+> a dia na sessão X11, e é isso que a RC 3 quer confirmar com mais pessoas e
 > mais computadores. Instale num computador com **backup** (ou
 > experimente antes no modo live ou numa máquina virtual) e conte o que
 > encontrou pelo menu **Sessão > Relatar problema**. O sistema instalado recebe
@@ -56,6 +56,7 @@
 | **Dock com Abas** | Uma prateleira horizontal com abas, inspirada no OPENSTEP 4.0 beta, com os aplicativos abertos e os favoritos ([tabbed-dock](https://github.com/big-windowmaker/tabbed-dock)). |
 | **Acessibilidade** | Leitor de tela Orca com **Super+Alt+S**; teclado na tela, digitação pelo controle e controle na tela ([big-keyboard](https://github.com/big-windowmaker/big-keyboard), em português e inglês); lupa com Ctrl+Alt+roda. |
 | **Monitores** | *Configurações > Monitores*: resolução, disposição, perfis e volta automática em 15 s se algo der errado; na aba *Inatividade*, quando bloquear, suspender e (no X11) desligar o monitor ([big-wm-display-resolution](https://github.com/big-windowmaker/big-wm-display-resolution)). |
+| **Recuperação do sistema** | Quando a área de trabalho não abre, a tela de login oferece uma sessão que procura o defeito (disco cheio, sem internet, atualização interrompida, placa de vídeo) e leva ao conserto ([big-recovery](https://github.com/big-windowmaker/big-recovery)). |
 | **Atualizações assinadas** | Os pacotes do Big WindowMaker vêm do repositório `[big-wm]`, assinado e conferido pelo `pacman`; um pacote adulterado é recusado. |
 | **Leve** | A sessão X11 usa cerca de 300 MiB de memória (PSS), e o sistema todo cerca de 950 MiB, cinco minutos depois do login numa máquina de 4 GiB. |
 
@@ -91,22 +92,22 @@
 
 ## 📥 Baixar a ISO
 
-**Versão atual:** Big WindowMaker **RC 2** (20/12/2026, kernel 6.18).
+**Versão atual:** Big WindowMaker **RC 3** (25/12/2026, kernel 6.18).
 
 <p align="center">
-  <a href="https://github.com/big-windowmaker/build-iso/releases/tag/big-windowmaker_RC2_2026-12-20_k618-r104"><img src="https://img.shields.io/badge/Baixar-RC%202%20de%2020%2F12%2F2026-2d85c6?style=for-the-badge" alt="Baixar a RC 2 de 20/12/2026"></a>
+  <a href="https://github.com/big-windowmaker/build-iso/releases/tag/big-windowmaker_RC3_2026-12-25_k618-r114"><img src="https://img.shields.io/badge/Baixar-RC%203%20de%2025%2F12%2F2026-2d85c6?style=for-the-badge" alt="Baixar a RC 3 de 25/12/2026"></a>
 </p>
 
-A ISO tem 5,0 GiB (5,4 GB) e o GitHub limita cada arquivo a 2 GB, por isso ela vem em
+A ISO tem 5,0 GiB (5,4 GB) e o GitHub limita cada arquivo a 2 GiB (2,15 GB), por isso ela vem em
 **três partes `.7z`**. Baixe as três para a mesma pasta, junto com o
 `SHA256SUMS`:
 
 | Arquivo | Tamanho |
 |---|---|
-| [`big-windowmaker_RC2_2026-12-20_k618-r104.iso.7z.001`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC2_2026-12-20_k618-r104/big-windowmaker_RC2_2026-12-20_k618-r104.iso.7z.001) | 2,10 GB |
-| [`big-windowmaker_RC2_2026-12-20_k618-r104.iso.7z.002`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC2_2026-12-20_k618-r104/big-windowmaker_RC2_2026-12-20_k618-r104.iso.7z.002) | 2,10 GB |
-| [`big-windowmaker_RC2_2026-12-20_k618-r104.iso.7z.003`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC2_2026-12-20_k618-r104/big-windowmaker_RC2_2026-12-20_k618-r104.iso.7z.003) | 1,18 GB |
-| [`SHA256SUMS`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC2_2026-12-20_k618-r104/SHA256SUMS) | somas de verificação |
+| [`big-windowmaker_RC3_2026-12-25_k618-r114.iso.7z.001`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC3_2026-12-25_k618-r114/big-windowmaker_RC3_2026-12-25_k618-r114.iso.7z.001) | 2,10 GB |
+| [`big-windowmaker_RC3_2026-12-25_k618-r114.iso.7z.002`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC3_2026-12-25_k618-r114/big-windowmaker_RC3_2026-12-25_k618-r114.iso.7z.002) | 2,10 GB |
+| [`big-windowmaker_RC3_2026-12-25_k618-r114.iso.7z.003`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC3_2026-12-25_k618-r114/big-windowmaker_RC3_2026-12-25_k618-r114.iso.7z.003) | 1,17 GB |
+| [`SHA256SUMS`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC3_2026-12-25_k618-r114/SHA256SUMS) | somas de verificação |
 
 > [!TIP]
 > As ISOs saem como *pre-release*, e o atalho "latest" do GitHub ignora
@@ -125,7 +126,7 @@ de "o pendrive não dá boot".
 ```sh
 # Arch/Manjaro/BigLinux: sudo pacman -S 7zip   ·   Debian/Ubuntu: sudo apt install 7zip
 grep '\.7z\.' SHA256SUMS | sha256sum -c         # confere as três partes; falha se faltar uma
-7z x big-windowmaker_RC2_2026-12-20_k618-r104.iso.7z.001
+7z x big-windowmaker_RC3_2026-12-25_k618-r114.iso.7z.001
 grep '\.iso$' SHA256SUMS | sha256sum -c          # confere a .iso
 ```
 
@@ -143,13 +144,13 @@ de novo.
 3. Confira a ISO no PowerShell, na pasta dos arquivos:
 
    ```powershell
-   Get-FileHash .\big-windowmaker_RC2_2026-12-20_k618-r104.iso -Algorithm SHA256
+   Get-FileHash .\big-windowmaker_RC3_2026-12-25_k618-r114.iso -Algorithm SHA256
    ```
 
 4. O resultado precisa ser igual a:
 
    ```text
-   31E2A61256A5627480174D7070D620D362C205C9F074B19AFC5284A6CAD792C6
+   81B07A8D601202F0921D7710EFD6F75B602BDFFB065AD21FB041DA3F0B7CAA46
    ```
 
 </details>
@@ -160,14 +161,14 @@ de novo.
 ```sh
 brew install sevenzip
 grep '\.7z\.' SHA256SUMS | shasum -a 256 -c
-7zz x big-windowmaker_RC2_2026-12-20_k618-r104.iso.7z.001
-shasum -a 256 big-windowmaker_RC2_2026-12-20_k618-r104.iso
+7zz x big-windowmaker_RC3_2026-12-25_k618-r114.iso.7z.001
+shasum -a 256 big-windowmaker_RC3_2026-12-25_k618-r114.iso
 ```
 
 </details>
 
 SHA-256 da ISO:
-`31e2a61256a5627480174d7070d620d362c205c9f074b19afc5284a6cad792c6`
+`81b07a8d601202f0921d7710efd6f75b602bdffb065ad21fb041da3f0b7caa46`
 
 ## 💾 Gravar no pendrive
 
@@ -190,7 +191,7 @@ Use o disco inteiro (`/dev/sdb`), não uma partição (`/dev/sdb1`).
 
 ```sh
 lsblk -o NAME,SIZE,MODEL,TRAN
-sudo dd if=big-windowmaker_RC2_2026-12-20_k618-r104.iso of=/dev/sdX bs=4M status=progress oflag=sync
+sudo dd if=big-windowmaker_RC3_2026-12-25_k618-r114.iso of=/dev/sdX bs=4M status=progress oflag=sync
 ```
 
 > [!WARNING]
@@ -310,7 +311,9 @@ janela de **Boas-vindas**, um tour pelo Menu, Dock, Clip e atalhos.
 **Escolha a sessão na tela de login (wdm).** A tecla **F2** alterna o campo
 **Sessão** entre **Big WindowMaker (X11)** (padrão, mais completo) e **Big
 WindowMaker (Wayland)** (experimental); depois entre normalmente. A escolha
-fica guardada para o próximo login.
+fica guardada para o próximo login. A lista tem também a **Recuperação do
+sistema**, para quando a área de trabalho não abre
+(veja [Problemas comuns](#-problemas-comuns)).
 
 | | |
 |---|---|
@@ -423,6 +426,19 @@ boot options and hardware fixes**. Com placas NVIDIA, prefira a sessão X11.
 </details>
 
 <details>
+<summary><b>A área de trabalho não abre depois do login</b></summary>
+
+Na tela de login, aperte **F2** até aparecer **Recuperação do sistema** (ou
+escolha essa opção na lista **Sessão**) e entre com a sua senha. A recuperação
+mostra o que está errado, na ordem em que convém consertar, e abre a página de
+cada conserto: a tela, a área de trabalho, voltar a um ponto de restauração ou
+pedir ajuda. **Voltar ao login** sai dela, e o login volta a oferecer a sessão
+que você usava.
+
+<img src="https://raw.githubusercontent.com/big-windowmaker/.github/main/profile/images/recuperacao-do-sistema.png" width="100%" alt="Recuperação do sistema: a verificação de disco, internet, atualização e placa de vídeo, os quatro problemas mais comuns e as ferramentas">
+</details>
+
+<details>
 <summary><b>O 7-Zip diz que o arquivo está incompleto</b></summary>
 
 Faltou uma das três partes, ou uma delas veio com tamanho errado. As três
@@ -433,7 +449,7 @@ precisam estar na mesma pasta, com os nomes originais. Rode a verificação do
 <details>
 <summary><b>A sessão Wayland não abre ou fica lenta</b></summary>
 
-O Wayland ainda é experimental na RC 2. Volte para **Big WindowMaker (X11)** na
+O Wayland ainda é experimental na RC 3. Volte para **Big WindowMaker (X11)** na
 lista **Sessão (F2)** da tela de login. Em máquina virtual, ligue a aceleração
 3D ou use o X11. Limites conhecidos do wlmaker 0.8: sem métodos de entrada
 (IME), compartilhamento de tela só com GPU e o Orca sem os comandos da tecla
@@ -498,6 +514,37 @@ padrão travava a GPU ("GPU HANG" no `journalctl -k`). Se ainda travar na
 sessão Wayland, acrescente `WLR_RENDERER=pixman` ao `/etc/environment` e
 reinicie.
 </details>
+
+## 🆕 Novidades da RC 3
+
+Desde a RC 2 (20/12), com o big-wm 1.4.2. Quem já instalou recebe tudo pelo `sudo pacman -Syu`.
+
+- **Recuperação do sistema** (refeita para o Big WindowMaker): a sessão da tela
+  de login agora conhece o Window Maker e o wlmaker. Devolve ao padrão a tela, o
+  Dock, o menu e as preferências de cada um, guarda o que troca para você poder
+  desfazer e segue o visual do sistema. Antes, várias ferramentas respondiam
+  "não instalado", porque só as do KDE, do GNOME e do BigDesktop eram procuradas.
+- **Instalação assistida:** se faltar um programa de que a recuperação precisa,
+  ela diz qual é e pergunta antes de instalar, sem atualização parcial.
+- **Pontos de restauração e Liberar espaço** com a mesma aparência, e os pontos
+  continuam compatíveis com o Timeshift e o Pamac.
+- **Tela de login** (wdm 1.28-19): depois de usar a recuperação, o login volta a
+  oferecer a sua sessão de sempre, e a lembrança dela não depende mais do
+  relógio do computador.
+- **`labwc` corrigido** (0.20.3-2.1): janelas de programas do X11 que às vezes
+  não apareciam na recuperação voltaram a aparecer.
+- **Gerenciador de arquivos** (Thunar 4.21.9+r21): já dá para arrastar arquivos
+  para programas isolados, como os Flatpaks, e os nomes e submenus das ações
+  personalizadas foram corrigidos.
+- **Notificações:** os balões respondem ao clique mesmo com o disco ocupado.
+- **Tela de bloqueio (X11):** acordar o monitor mostra direto a tela de
+  bloqueio, sem piscar com um aviso em inglês.
+- **Sessão Wayland** (wlmaker `1:0.8.r96.g5576886-30`): o relógio não aparece
+  mais fora do lugar logo depois do login, um dockapp que se desenha cedo
+  demais não derruba mais a sessão, e janelas de programas do X11 que às vezes
+  não apareciam aparecem sempre.
+- **Terminal:** o AshyTerm não diz mais, na primeira abertura, que a
+  configuração estava corrompida.
 
 ## 🆕 Novidades da RC 2
 
@@ -691,10 +738,10 @@ menos as mudanças do instalador e da lista de programas da ISO.
 | | |
 |---|---|
 | **Base** | [BigCommunity](https://communitybig.org) (edição `bigcommunity/wmaker`), sobre o BigLinux e o Manjaro; pacotes do ramo *testing* da BigCommunity/BigLinux. Kernel 6.18 LTS. |
-| **Sessão X11** | [Window Maker](https://www.windowmaker.org/) 0.96.0 (git `558e67f` + 38 patches), compositor `picom` opcional (*Configurações > Efeitos visuais*). |
-| **Sessão Wayland** | [wlmaker](https://github.com/phkaeser/wlmaker) 0.8 (git `5576886` + 216 patches; os que servem a todos são enviados ao autor) e XWayland para programas X11. |
+| **Sessão X11** | [Window Maker](https://www.windowmaker.org/) 0.96.0 (git `558e67f` + 40 patches), compositor `picom` opcional (*Configurações > Efeitos visuais*). |
+| **Sessão Wayland** | [wlmaker](https://github.com/phkaeser/wlmaker) 0.8 (git `5576886` + 228 patches; os que servem a todos são enviados ao autor) e XWayland para programas X11. |
 | **Login e bloqueio** | wdm (Window Maker Display Manager); bloqueio pelo `xsecurelock` no X11 e `gtklock` no Wayland, com a mesma aparência. |
-| **Componentes próprios** | big-wm 1.3.1 (sessões, temas, menus, integração), wmake-zones 0.6.1, Relógio e Calendário 0.1.1, Dock com Abas 0.3.3, big-keyboard 0.3.1, big-wm-display-resolution, cerca de 30 dockapps. |
+| **Componentes próprios** | big-wm 1.4.2 (sessões, temas, menus, integração), wmake-zones 0.6.1, Relógio e Calendário 0.3.0, Dock com Abas 0.4.2, big-recovery (do BigLinux, adaptado), big-keyboard 0.3.1, big-wm-display-resolution, cerca de 30 dockapps. |
 | **Drivers** | `big-driver-manager-cli` (do BigLinux): na live e na instalação, conforme a opção do boot (`driver=nonfree` na entrada recomendada, `driver=free` na 2). |
 | **Disco** | Btrfs com subvolumes `@` e `@home` (pontos de restauração), `/boot` dentro da raiz, memória virtual em zram e arquivo de swap (sem partição de swap). |
 | **Segurança** | Firewall `ufw` ligado; repositório `[big-wm]` assinado com a chave `2F36 D64F 633B BA80 052F 4893 4AF5 FC29 61C2 E4AF` (pacote `big-wm-keyring`); `SigLevel = Required`. |
@@ -719,6 +766,7 @@ Documentação técnica:
 | [tabbed-dock](https://github.com/big-windowmaker/tabbed-dock) | Dock horizontal com abas e o controlador no Dock (X11 e Wayland) | [![CI](https://github.com/big-windowmaker/tabbed-dock/actions/workflows/ci.yml/badge.svg)](https://github.com/big-windowmaker/tabbed-dock/actions/workflows/ci.yml) |
 | [big-wm-clock-calendar](https://github.com/big-windowmaker/big-wm-clock-calendar) | Relógio e Calendário: dockapp com hora, data e próximo compromisso, e agenda com calendários locais, ICS e CalDAV | [![CI](https://github.com/big-windowmaker/big-wm-clock-calendar/actions/workflows/ci.yml/badge.svg)](https://github.com/big-windowmaker/big-wm-clock-calendar/actions/workflows/ci.yml) |
 | [wmake-zones](https://github.com/big-windowmaker/wmake-zones) | Zonas de encaixe, mosaico e Rolagem de janelas (X11 e Wayland) | [![CI](https://github.com/big-windowmaker/wmake-zones/actions/workflows/ci.yml/badge.svg)](https://github.com/big-windowmaker/wmake-zones/actions/workflows/ci.yml) |
+| [big-recovery](https://github.com/big-windowmaker/big-recovery) | Fork do [big-recovery](https://github.com/biglinux/big-recovery) do BigLinux: recuperação do sistema, pontos de restauração e liberação de espaço | [![CI](https://github.com/big-windowmaker/big-recovery/actions/workflows/ci.yml/badge.svg)](https://github.com/big-windowmaker/big-recovery/actions/workflows/ci.yml) |
 | [repo](https://github.com/big-windowmaker/repo) | Repositório pacman assinado `[big-wm]` | [![publicar](https://github.com/big-windowmaker/repo/actions/workflows/publicar.yml/badge.svg)](https://github.com/big-windowmaker/repo/actions/workflows/publicar.yml) |
 | [build-iso](https://github.com/big-windowmaker/build-iso) | Geração da ISO, boot em VMs e teste de instalação (BIOS e UEFI) | [![Build ISO](https://github.com/big-windowmaker/build-iso/actions/workflows/build-iso.yml/badge.svg)](https://github.com/big-windowmaker/build-iso/actions/workflows/build-iso.yml) |
 | [iso-profiles](https://github.com/big-windowmaker/iso-profiles) | Perfil da edição `bigcommunity/wmaker` | |
@@ -730,7 +778,7 @@ Documentação técnica:
 
 ## 🤝 Contribuir
 
-- **Testar a RC 2** é a contribuição que mais ajuda agora: instale, use por
+- **Testar a RC 3** é a contribuição que mais ajuda agora: instale, use por
   alguns dias e relate o que encontrar (*Sessão > Relatar problema*).
 - **Código:** leia o [guia de contribuição](https://github.com/big-windowmaker/.github/blob/main/CONTRIBUTING.md).
   Correções no Window Maker e no wlmaker também seguem para os projetos originais.
@@ -774,7 +822,7 @@ stable) and **Wayland** with [wlmaker](https://github.com/phkaeser/wlmaker)
 snap zones and tiling, light and dark themes across GTK, libadwaita and Qt,
 clipboard history, the Orca screen reader (Super+Alt+S), an on-screen
 keyboard and gamepad in English and Portuguese, and a monitor manager, all in
-the NeXTSTEP style. **RC 2** is the release candidate for the final release: download
+the NeXTSTEP style. **RC 3** is the release candidate for the final release: download
 it from the [build-iso releases](https://github.com/big-windowmaker/build-iso/releases)
 (three `.7z` parts plus `SHA256SUMS`, see [Baixar a ISO](#-baixar-a-iso)),
 try it live or in a virtual machine, and install it with the Calamares
