@@ -98,7 +98,7 @@
   <a href="https://github.com/big-windowmaker/build-iso/releases/tag/big-windowmaker_RC3_2026-12-25_k618-r114"><img src="https://img.shields.io/badge/Baixar-RC%203%20de%2025%2F12%2F2026-2d85c6?style=for-the-badge" alt="Baixar a RC 3 de 25/12/2026"></a>
 </p>
 
-A ISO tem 5,0 GiB (5,4 GB) e o GitHub limita cada arquivo a 2 GB, por isso ela vem em
+A ISO tem 5,0 GiB (5,4 GB) e o GitHub limita cada arquivo a 2 GiB (2,15 GB), por isso ela vem em
 **três partes `.7z`**. Baixe as três para a mesma pasta, junto com o
 `SHA256SUMS`:
 
@@ -311,7 +311,9 @@ janela de **Boas-vindas**, um tour pelo Menu, Dock, Clip e atalhos.
 **Escolha a sessão na tela de login (wdm).** A tecla **F2** alterna o campo
 **Sessão** entre **Big WindowMaker (X11)** (padrão, mais completo) e **Big
 WindowMaker (Wayland)** (experimental); depois entre normalmente. A escolha
-fica guardada para o próximo login.
+fica guardada para o próximo login. A lista tem também a **Recuperação do
+sistema**, para quando a área de trabalho não abre
+(veja [Problemas comuns](#-problemas-comuns)).
 
 | | |
 |---|---|
@@ -427,10 +429,11 @@ boot options and hardware fixes**. Com placas NVIDIA, prefira a sessão X11.
 <summary><b>A área de trabalho não abre depois do login</b></summary>
 
 Na tela de login, aperte **F2** até aparecer **Recuperação do sistema** (ou
-escolha na lista **Sessão**) e entre com a sua senha. Ela mostra o que está errado, na ordem em que convém consertar, e
-abre a página de cada conserto: a tela, a área de trabalho, voltar a um ponto
-de restauração ou pedir ajuda. **Voltar ao login** sai dela, e o login volta a
-oferecer a sessão que você usava.
+escolha essa opção na lista **Sessão**) e entre com a sua senha. A recuperação
+mostra o que está errado, na ordem em que convém consertar, e abre a página de
+cada conserto: a tela, a área de trabalho, voltar a um ponto de restauração ou
+pedir ajuda. **Voltar ao login** sai dela, e o login volta a oferecer a sessão
+que você usava.
 
 <img src="https://raw.githubusercontent.com/big-windowmaker/.github/main/profile/images/recuperacao-do-sistema.png" width="100%" alt="Recuperação do sistema: a verificação de disco, internet, atualização e placa de vídeo, os quatro problemas mais comuns e as ferramentas">
 </details>
@@ -530,8 +533,9 @@ Desde a RC 2 (20/12), com o big-wm 1.4.2. Quem já instalou recebe tudo pelo `su
   relógio do computador.
 - **`labwc` corrigido** (0.20.3-2.1): janelas de programas do X11 que às vezes
   não apareciam na recuperação voltaram a aparecer.
-- **Gerenciador de arquivos** (Thunar 4.21.9+r21): arrastar arquivos para programas
-  isolados, como os Flatpaks, e as correções das ações personalizadas.
+- **Gerenciador de arquivos** (Thunar 4.21.9+r21): já dá para arrastar arquivos
+  para programas isolados, como os Flatpaks, e os nomes e submenus das ações
+  personalizadas foram corrigidos.
 - **Notificações:** os balões respondem ao clique mesmo com o disco ocupado.
 - **Tela de bloqueio (X11):** acordar o monitor mostra direto a tela de
   bloqueio, sem piscar com um aviso em inglês.
@@ -735,7 +739,7 @@ menos as mudanças do instalador e da lista de programas da ISO.
 |---|---|
 | **Base** | [BigCommunity](https://communitybig.org) (edição `bigcommunity/wmaker`), sobre o BigLinux e o Manjaro; pacotes do ramo *testing* da BigCommunity/BigLinux. Kernel 6.18 LTS. |
 | **Sessão X11** | [Window Maker](https://www.windowmaker.org/) 0.96.0 (git `558e67f` + 40 patches), compositor `picom` opcional (*Configurações > Efeitos visuais*). |
-| **Sessão Wayland** | [wlmaker](https://github.com/phkaeser/wlmaker) 0.8 (git `5576886` + 225 patches; os que servem a todos são enviados ao autor) e XWayland para programas X11. |
+| **Sessão Wayland** | [wlmaker](https://github.com/phkaeser/wlmaker) 0.8 (git `5576886` + 228 patches; os que servem a todos são enviados ao autor) e XWayland para programas X11. |
 | **Login e bloqueio** | wdm (Window Maker Display Manager); bloqueio pelo `xsecurelock` no X11 e `gtklock` no Wayland, com a mesma aparência. |
 | **Componentes próprios** | big-wm 1.4.2 (sessões, temas, menus, integração), wmake-zones 0.6.1, Relógio e Calendário 0.3.0, Dock com Abas 0.4.2, big-recovery (do BigLinux, adaptado), big-keyboard 0.3.1, big-wm-display-resolution, cerca de 30 dockapps. |
 | **Drivers** | `big-driver-manager-cli` (do BigLinux): na live e na instalação, conforme a opção do boot (`driver=nonfree` na entrada recomendada, `driver=free` na 2). |
