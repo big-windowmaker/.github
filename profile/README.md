@@ -535,6 +535,9 @@ Desde a RC 2 (20/12), com o big-wm 1.4.2. Quem já instalou recebe tudo pelo `su
 - **Notificações:** os balões respondem ao clique mesmo com o disco ocupado.
 - **Tela de bloqueio (X11):** acordar o monitor mostra direto a tela de
   bloqueio, sem piscar com um aviso em inglês.
+- **Sessão Wayland** (wlmaker `1:0.8.r96.g5576886-30`): o relógio não aparece
+  mais fora do lugar logo depois do login, e um dockapp que se desenha cedo
+  demais não derruba mais a sessão.
 - **Terminal:** o AshyTerm não diz mais, na primeira abertura, que a
   configuração estava corrompida.
 
