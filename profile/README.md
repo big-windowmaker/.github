@@ -309,11 +309,11 @@ janela de **Boas-vindas**, um tour pelo Menu, Dock, Clip e atalhos.
 
 ## 👋 Primeiros passos
 
-**Escolha a sessão na tela de login (wdm).** A tecla **F2** troca o campo
-**Sessão**: **Big WindowMaker (X11)** é a padrão, mais completa; **Big
-WindowMaker (Wayland)** é a experimental, e aparece ao teclar F2 duas vezes.
-Depois entre normalmente. A escolha fica guardada para o próximo login. Entre
-as duas está a **Recuperação do sistema**, para quando a área de trabalho não abre
+**Escolha a sessão na tela de login (wdm).** Tecle **F2** até o campo
+**Sessão** mostrar a que você quer e entre normalmente: **Big WindowMaker
+(X11)** é a padrão, mais completa; **Big WindowMaker (Wayland)** é a
+experimental. A escolha fica guardada para o próximo login. A lista tem também
+a **Recuperação do sistema**, para quando a área de trabalho não abre
 (veja [Problemas comuns](#-problemas-comuns)).
 
 | | |
