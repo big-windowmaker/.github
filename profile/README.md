@@ -47,7 +47,8 @@
 | | |
 |---|---|
 | **Duas sessões, a mesma cara** | Window Maker no X11 (padrão, estável) e wlmaker no Wayland (experimental), com o mesmo tema, menus, papel de parede e atalhos. Você escolhe na tela de login. |
-| **Dock, Clip e dockapps** | Dock com relógio, bandeja, volume, CPU, memória e rede; Clip com navegador e arquivos; cerca de 30 dockapps clássicos (wmcube, wmglobe, wmweather, wmmoonclock...) prontos em *Configurações > Dockapps*. |
+| **Dock, Clip e dockapps** | Dock com relógio, bandeja, volume, CPU, memória e rede; Clip com navegador e arquivos; cerca de 30 dockapps clássicos (wmcube, wmglobe, wmweather, wmmoonclock...) já instalados e outros na **Central de DockApps**, 190 ao todo, que também instala um arquivo baixado e põe várias cópias do mesmo ([big-wm-dockapp-center](https://github.com/big-windowmaker/big-wm-dockapp-center); [catálogo com 399](https://big-windowmaker.github.io/dockapps/)). |
+| **Gerenciador de arquivos** | O **Big WM FileViewer**, com as colunas e a prateleira do NeXTSTEP, visualização de arquivos e os plugins do Thunar ([big-wm-fileviewer](https://github.com/big-windowmaker/big-wm-fileviewer)). Chega pela atualização do sistema; a ISO RC 3 ainda traz o Thunar. |
 | **Zonas, mosaico e Rolagem** | [wmake-zones](https://github.com/big-windowmaker/wmake-zones): zonas de encaixe ao arrastar (já vêm ligadas) e mosaico automático (Super+Shift+Z), também em vários monitores; no Wayland, a **Rolagem contínua**: as janelas em colunas numa faixa que rola, com visão geral e áreas de trabalho que aparecem conforme o uso. |
 | **Relógio e Calendário** | No Dock, a hora, a data e o próximo compromisso; parar o ponteiro em cima abre a agenda, e o calendário junta calendários locais, ICS e CalDAV ([big-wm-clock-calendar](https://github.com/big-windowmaker/big-wm-clock-calendar)). |
 | **Claro ou escuro** | *Aparência > Tema claro / Tema escuro* muda janelas, menus, Dock, GTK 2/3/4, libadwaita e Qt de uma vez. |
@@ -738,10 +739,10 @@ menos as mudanças do instalador e da lista de programas da ISO.
 | | |
 |---|---|
 | **Base** | [BigCommunity](https://communitybig.org) (edição `bigcommunity/wmaker`), sobre o BigLinux e o Manjaro; pacotes do ramo *testing* da BigCommunity/BigLinux. Kernel 6.18 LTS. |
-| **Sessão X11** | [Window Maker](https://www.windowmaker.org/) 0.96.0 (git `558e67f` + 40 patches), compositor `picom` opcional (*Configurações > Efeitos visuais*). |
-| **Sessão Wayland** | [wlmaker](https://github.com/phkaeser/wlmaker) 0.8 (git `5576886` + 228 patches; os que servem a todos são enviados ao autor) e XWayland para programas X11. |
+| **Sessão X11** | [Window Maker](https://www.windowmaker.org/) 0.96.0 (git `558e67f` + 43 patches), compositor `picom` opcional (*Configurações > Efeitos visuais*). |
+| **Sessão Wayland** | [wlmaker](https://github.com/phkaeser/wlmaker) 0.8 (git `5576886` + 240 patches; os que servem a todos são enviados ao autor) e XWayland para programas X11. |
 | **Login e bloqueio** | wdm (Window Maker Display Manager); bloqueio pelo `xsecurelock` no X11 e `gtklock` no Wayland, com a mesma aparência. |
-| **Componentes próprios** | big-wm 1.4.2 (sessões, temas, menus, integração), wmake-zones 0.6.1, Relógio e Calendário 0.3.0, Dock com Abas 0.4.2, big-recovery (do BigLinux, adaptado), big-keyboard 0.3.1, big-wm-display-resolution, cerca de 30 dockapps. |
+| **Componentes próprios** | big-wm 1.5.0 (sessões, temas, menus, integração), Big WM FileViewer 0.4.0, Central de DockApps 0.2.0, wmake-zones 0.6.1, Relógio e Calendário 0.3.1, Dock com Abas 0.4.4, big-recovery (do BigLinux, adaptado), big-keyboard 0.3.1, big-wm-display-resolution, cerca de 30 dockapps. |
 | **Drivers** | `big-driver-manager-cli` (do BigLinux): na live e na instalação, conforme a opção do boot (`driver=nonfree` na entrada recomendada, `driver=free` na 2). |
 | **Disco** | Btrfs com subvolumes `@` e `@home` (pontos de restauração), `/boot` dentro da raiz, memória virtual em zram e arquivo de swap (sem partição de swap). |
 | **Segurança** | Firewall `ufw` ligado; repositório `[big-wm]` assinado com a chave `2F36 D64F 633B BA80 052F 4893 4AF5 FC29 61C2 E4AF` (pacote `big-wm-keyring`); `SigLevel = Required`. |
@@ -765,6 +766,8 @@ Documentação técnica:
 | [big-trust-alt](https://github.com/big-windowmaker/big-trust-alt) | Abrir programas do Windows com segurança: análise do arquivo e alternativas para Linux | |
 | [tabbed-dock](https://github.com/big-windowmaker/tabbed-dock) | Dock horizontal com abas e o controlador no Dock (X11 e Wayland) | [![CI](https://github.com/big-windowmaker/tabbed-dock/actions/workflows/ci.yml/badge.svg)](https://github.com/big-windowmaker/tabbed-dock/actions/workflows/ci.yml) |
 | [big-wm-clock-calendar](https://github.com/big-windowmaker/big-wm-clock-calendar) | Relógio e Calendário: dockapp com hora, data e próximo compromisso, e agenda com calendários locais, ICS e CalDAV | [![CI](https://github.com/big-windowmaker/big-wm-clock-calendar/actions/workflows/ci.yml/badge.svg)](https://github.com/big-windowmaker/big-wm-clock-calendar/actions/workflows/ci.yml) |
+| [big-wm-fileviewer](https://github.com/big-windowmaker/big-wm-fileviewer) | Gerenciador de arquivos no estilo do FileViewer do NeXTSTEP (X11 e Wayland) | [![CI](https://github.com/big-windowmaker/big-wm-fileviewer/actions/workflows/ci.yml/badge.svg)](https://github.com/big-windowmaker/big-wm-fileviewer/actions/workflows/ci.yml) |
+| [big-wm-dockapp-center](https://github.com/big-windowmaker/big-wm-dockapp-center) | Central de DockApps: procurar, instalar, configurar e pôr dockapps no Dock (X11 e Wayland) | [![CI](https://github.com/big-windowmaker/big-wm-dockapp-center/actions/workflows/ci.yml/badge.svg)](https://github.com/big-windowmaker/big-wm-dockapp-center/actions/workflows/ci.yml) |
 | [wmake-zones](https://github.com/big-windowmaker/wmake-zones) | Zonas de encaixe, mosaico e Rolagem de janelas (X11 e Wayland) | [![CI](https://github.com/big-windowmaker/wmake-zones/actions/workflows/ci.yml/badge.svg)](https://github.com/big-windowmaker/wmake-zones/actions/workflows/ci.yml) |
 | [big-recovery](https://github.com/big-windowmaker/big-recovery) | Fork do [big-recovery](https://github.com/biglinux/big-recovery) do BigLinux: recuperação do sistema, pontos de restauração e liberação de espaço | [![CI](https://github.com/big-windowmaker/big-recovery/actions/workflows/ci.yml/badge.svg)](https://github.com/big-windowmaker/big-recovery/actions/workflows/ci.yml) |
 | [repo](https://github.com/big-windowmaker/repo) | Repositório pacman assinado `[big-wm]` | [![publicar](https://github.com/big-windowmaker/repo/actions/workflows/publicar.yml/badge.svg)](https://github.com/big-windowmaker/repo/actions/workflows/publicar.yml) |
@@ -808,8 +811,9 @@ Documentação técnica:
 O Window Maker, o wlmaker e os demais projetos continuam com os seus
 autores e mantenedores; o Big WindowMaker integra, empacota e corrige.
 
-Software livre: cada repositório traz a sua licença (big-wm, wmake-zones e
-tabbed-dock, big-wm-display-resolution e este perfil (.github): GPL-2.0-or-later; build-iso e biglinux-livecd: GPL-3.0;
+Software livre: cada repositório traz a sua licença (big-wm, wmake-zones,
+tabbed-dock, big-wm-display-resolution, big-wm-fileviewer, big-wm-dockapp-center e
+este perfil (.github): GPL-2.0-or-later; build-iso e biglinux-livecd: GPL-3.0;
 PKGBUILDs do packages: 0BSD).
 
 ## In English
