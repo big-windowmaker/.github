@@ -302,8 +302,9 @@ está. Em cada etapa, confira e clique em **Próximo**, embaixo à direita:
 > quando o computador conectar à internet. O registro da instalação fica em
 > `/var/log/installation.log`.
 
-**4. Primeiro login.** Depois de reiniciar, a tela de login (wdm) já mostra o
-seu usuário: tecle **Enter**, digite a senha e tecle **Enter** de novo. A
+**4. Primeiro login.** Se você marcou *Entrar automaticamente*, a área de
+trabalho abre sozinha depois de reiniciar. Senão, a tela de login (wdm) já mostra
+o seu usuário: tecle **Enter**, digite a senha e tecle **Enter** de novo. A
 sessão padrão é a **X11**; para trocar, veja abaixo. No primeiro login abre a
 janela de **Boas-vindas**, um tour pelo Menu, Dock, Clip e atalhos.
 
@@ -793,7 +794,7 @@ menos as mudanças do instalador e da lista de programas da ISO.
 | **Sessão X11** | [Window Maker](https://www.windowmaker.org/) 0.96.0 (git `558e67f` + 48 patches), compositor `picom` opcional (*Configurações > Efeitos visuais*). |
 | **Sessão Wayland** | [wlmaker](https://github.com/phkaeser/wlmaker) 0.8 (git `5576886` + 248 patches; os que servem a todos são enviados ao autor) e XWayland para programas X11. |
 | **Login e bloqueio** | wdm (Window Maker Display Manager); bloqueio pelo `xsecurelock` no X11 e `gtklock` no Wayland, com a mesma aparência. |
-| **Componentes próprios** | big-wm 1.6.0 (sessões, temas, menus, integração), Big WM FileViewer 0.4.2, Central de DockApps 0.2.1, wmake-zones 0.6.2, Relógio e Calendário 0.3.2, Dock com Abas 0.4.5, big-recovery (do BigLinux, adaptado), big-keyboard 0.3.2, big-wm-display-resolution, Big Trust Alt 0.2.1, cerca de 30 dockapps. |
+| **Componentes próprios** | big-wm 1.6.1 (sessões, temas, menus, integração), Big WM FileViewer 0.4.2, Central de DockApps 0.2.1, wmake-zones 0.6.2, Relógio e Calendário 0.3.2, Dock com Abas 0.4.5, big-recovery (do BigLinux, adaptado), big-keyboard 0.3.2, big-wm-display-resolution, Big Trust Alt 0.2.1, cerca de 30 dockapps. |
 | **Drivers** | `big-driver-manager-cli` (do BigLinux): na live e na instalação, conforme a opção do boot (`driver=nonfree` na entrada recomendada, `driver=free` na 2). |
 | **Disco** | Btrfs com subvolumes `@` e `@home` (pontos de restauração), `/boot` dentro da raiz, memória virtual em zram e arquivo de swap (sem partição de swap). |
 | **Segurança** | Firewall `ufw` ligado; repositório `[big-wm]` assinado com a chave `2F36 D64F 633B BA80 052F 4893 4AF5 FC29 61C2 E4AF` (pacote `big-wm-keyring`); `SigLevel = Required`. |
