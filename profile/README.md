@@ -93,10 +93,10 @@
 
 ## 📥 Baixar a ISO
 
-**Versão atual:** Big WindowMaker **RC 4** (29/12/2026, kernel 6.18).
+**Versão atual:** Big WindowMaker **RC 4** (30/12/2026, kernel 6.18).
 
 <p align="center">
-  <a href="https://github.com/big-windowmaker/build-iso/releases/tag/big-windowmaker_RC4_2026-12-29_k618-r121"><img src="https://img.shields.io/badge/Baixar-RC%204%20de%2029%2F12%2F2026-2d85c6?style=for-the-badge" alt="Baixar a RC 4 de 29/12/2026"></a>
+  <a href="https://github.com/big-windowmaker/build-iso/releases/tag/big-windowmaker_RC4_2026-12-30_k618-r123"><img src="https://img.shields.io/badge/Baixar-RC%204%20de%2030%2F12%2F2026-2d85c6?style=for-the-badge" alt="Baixar a RC 4 de 30/12/2026"></a>
 </p>
 
 A ISO tem 5,0 GiB (5,4 GB) e o GitHub limita cada arquivo a 2 GiB (2,15 GB), por isso ela vem em
@@ -105,10 +105,10 @@ A ISO tem 5,0 GiB (5,4 GB) e o GitHub limita cada arquivo a 2 GiB (2,15 GB), por
 
 | Arquivo | Tamanho |
 |---|---|
-| [`big-windowmaker_RC4_2026-12-29_k618-r121.iso.7z.001`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC4_2026-12-29_k618-r121/big-windowmaker_RC4_2026-12-29_k618-r121.iso.7z.001) | 2,10 GB |
-| [`big-windowmaker_RC4_2026-12-29_k618-r121.iso.7z.002`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC4_2026-12-29_k618-r121/big-windowmaker_RC4_2026-12-29_k618-r121.iso.7z.002) | 2,10 GB |
-| [`big-windowmaker_RC4_2026-12-29_k618-r121.iso.7z.003`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC4_2026-12-29_k618-r121/big-windowmaker_RC4_2026-12-29_k618-r121.iso.7z.003) | 1,18 GB |
-| [`SHA256SUMS`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC4_2026-12-29_k618-r121/SHA256SUMS) | somas de verificação |
+| [`big-windowmaker_RC4_2026-12-30_k618-r123.iso.7z.001`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC4_2026-12-30_k618-r123/big-windowmaker_RC4_2026-12-30_k618-r123.iso.7z.001) | 2,10 GB |
+| [`big-windowmaker_RC4_2026-12-30_k618-r123.iso.7z.002`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC4_2026-12-30_k618-r123/big-windowmaker_RC4_2026-12-30_k618-r123.iso.7z.002) | 2,10 GB |
+| [`big-windowmaker_RC4_2026-12-30_k618-r123.iso.7z.003`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC4_2026-12-30_k618-r123/big-windowmaker_RC4_2026-12-30_k618-r123.iso.7z.003) | 1,18 GB |
+| [`SHA256SUMS`](https://github.com/big-windowmaker/build-iso/releases/download/big-windowmaker_RC4_2026-12-30_k618-r123/SHA256SUMS) | somas de verificação |
 
 > [!TIP]
 > As ISOs saem como *pre-release*, e o atalho "latest" do GitHub ignora
@@ -127,7 +127,7 @@ de "o pendrive não dá boot".
 ```sh
 # Arch/Manjaro/BigLinux: sudo pacman -S 7zip   ·   Debian/Ubuntu: sudo apt install 7zip
 grep '\.7z\.' SHA256SUMS | sha256sum -c         # confere as três partes; falha se faltar uma
-7z x big-windowmaker_RC4_2026-12-29_k618-r121.iso.7z.001
+7z x big-windowmaker_RC4_2026-12-30_k618-r123.iso.7z.001
 grep '\.iso$' SHA256SUMS | sha256sum -c          # confere a .iso
 ```
 
@@ -145,13 +145,13 @@ de novo.
 3. Confira a ISO no PowerShell, na pasta dos arquivos:
 
    ```powershell
-   Get-FileHash .\big-windowmaker_RC4_2026-12-29_k618-r121.iso -Algorithm SHA256
+   Get-FileHash .\big-windowmaker_RC4_2026-12-30_k618-r123.iso -Algorithm SHA256
    ```
 
 4. O resultado precisa ser igual a:
 
    ```text
-   2DC35214C1641487AA9B2C2968D826A42F7764B287136E05BBAC13F5C816EE9B
+   37157CA2FA2A387CFAD1BB44099F1987BE8E8DCD2EFA8577241F39898E097686
    ```
 
 </details>
@@ -162,14 +162,14 @@ de novo.
 ```sh
 brew install sevenzip
 grep '\.7z\.' SHA256SUMS | shasum -a 256 -c
-7zz x big-windowmaker_RC4_2026-12-29_k618-r121.iso.7z.001
-shasum -a 256 big-windowmaker_RC4_2026-12-29_k618-r121.iso
+7zz x big-windowmaker_RC4_2026-12-30_k618-r123.iso.7z.001
+shasum -a 256 big-windowmaker_RC4_2026-12-30_k618-r123.iso
 ```
 
 </details>
 
 SHA-256 da ISO:
-`2dc35214c1641487aa9b2c2968d826a42f7764b287136e05bbac13f5c816ee9b`
+`37157ca2fa2a387cfad1bb44099f1987be8e8dcd2efa8577241f39898e097686`
 
 ## 💾 Gravar no pendrive
 
@@ -192,7 +192,7 @@ Use o disco inteiro (`/dev/sdb`), não uma partição (`/dev/sdb1`).
 
 ```sh
 lsblk -o NAME,SIZE,MODEL,TRAN
-sudo dd if=big-windowmaker_RC4_2026-12-29_k618-r121.iso of=/dev/sdX bs=4M status=progress oflag=sync
+sudo dd if=big-windowmaker_RC4_2026-12-30_k618-r123.iso of=/dev/sdX bs=4M status=progress oflag=sync
 ```
 
 > [!WARNING]
@@ -270,7 +270,7 @@ está. Em cada etapa, confira e clique em **Próximo**, embaixo à direita:
 | **Localização** | Região e fuso horário. O mapa já sugere pelo idioma (Brasil: *America / Sao Paulo*). |
 | **Teclado** | Para teclado brasileiro, *Portuguese (Brazil)* > *Padrão* (ABNT2). Teste digitando no campo de baixo (ç, acentos). |
 | **Partições** | **Apagar disco** usa o disco inteiro (Btrfs e, em UEFI, uma partição EFI). Confira o disco no alto: o nome e o tamanho precisam ser os do disco certo. *Particionamento manual* é para manter outro sistema. *Criptografar sistema* é opcional: a senha não pode ter acentos nem ç. |
-| **Usuários** | Seu nome; o instalador sugere o nome de usuário (minúsculas, sem espaço) e o do computador, que você pode trocar; a senha duas vezes. Deixe *Entrar automaticamente* desmarcado: nesta versão a tela de login ainda pede a senha. |
+| **Usuários** | Seu nome; o instalador sugere o nome de usuário (minúsculas, sem espaço) e o do computador, que você pode trocar; a senha duas vezes. Com *Entrar automaticamente* marcado, o computador liga direto na área de trabalho, sem a senha; marque só onde ninguém mais tem acesso a ele. |
 | **Resumo** | A página *Revisão* mostra tudo o que vai acontecer: **até aqui nada foi alterado**. Clicar em **Instalar** começa a gravar no disco. |
 | **Instalar** | A barra mostra o andamento. Enquanto isso, dá para jogar o **NeuroDefender**, um arcade retrô no próprio instalador. |
 | **Concluir** | *Instalação concluída*: clique em **Reiniciar o sistema** e retire o pendrive quando a tela apagar. |
@@ -302,8 +302,9 @@ está. Em cada etapa, confira e clique em **Próximo**, embaixo à direita:
 > quando o computador conectar à internet. O registro da instalação fica em
 > `/var/log/installation.log`.
 
-**4. Primeiro login.** Depois de reiniciar, a tela de login (wdm) já mostra o
-seu usuário: tecle **Enter**, digite a senha e tecle **Enter** de novo. A
+**4. Primeiro login.** Se você marcou *Entrar automaticamente*, a área de
+trabalho abre sozinha depois de reiniciar. Senão, a tela de login (wdm) já mostra
+o seu usuário: tecle **Enter**, digite a senha e tecle **Enter** de novo. A
 sessão padrão é a **X11**; para trocar, veja abaixo. No primeiro login abre a
 janela de **Boas-vindas**, um tour pelo Menu, Dock, Clip e atalhos.
 
@@ -518,8 +519,22 @@ reinicie.
 
 ## 🆕 Novidades da RC 4
 
-Desde a RC 3 (25/12), com o big-wm 1.6.0. Quem já instalou recebe tudo pelo
+Desde a RC 3 (25/12), com o big-wm 1.6.1. Quem já instalou recebe tudo pelo
 `sudo pacman -Syu`; saia e entre de novo na sessão depois de atualizar.
+
+A ISO da RC 4 foi refeita. Em relação à primeira, de 29/12 (`r121`):
+
+- **Entrar automaticamente** funciona: com a opção marcada no instalador, o
+  computador abre direto na última sessão usada, X11 ou Wayland. A senha não
+  fica guardada, e o chaveiro pede a dele no primeiro uso.
+- **Idioma:** os tipos de arquivo e os pedidos de senha aparecem no idioma
+  escolhido na instalação, também em português do Brasil e em chinês.
+- **Clip no Wayland:** as janelas não cobrem mais os ícones que passaram da
+  primeira coluna.
+- **Primeira inicialização:** um computador lento não fica mais com o pacman
+  travado.
+
+O que mudou desde a RC 3:
 
 - **Telas de 1024×768:** nenhuma janela abre atrás do Dock, do Clip ou do Dock
   com Abas, e os botões ficam à vista já na primeira abertura, também com o
@@ -777,9 +792,9 @@ menos as mudanças do instalador e da lista de programas da ISO.
 |---|---|
 | **Base** | [BigCommunity](https://communitybig.org) (edição `bigcommunity/wmaker`), sobre o BigLinux e o Manjaro; pacotes do ramo *testing* da BigCommunity/BigLinux. Kernel 6.18 LTS. |
 | **Sessão X11** | [Window Maker](https://www.windowmaker.org/) 0.96.0 (git `558e67f` + 48 patches), compositor `picom` opcional (*Configurações > Efeitos visuais*). |
-| **Sessão Wayland** | [wlmaker](https://github.com/phkaeser/wlmaker) 0.8 (git `5576886` + 247 patches; os que servem a todos são enviados ao autor) e XWayland para programas X11. |
+| **Sessão Wayland** | [wlmaker](https://github.com/phkaeser/wlmaker) 0.8 (git `5576886` + 248 patches; os que servem a todos são enviados ao autor) e XWayland para programas X11. |
 | **Login e bloqueio** | wdm (Window Maker Display Manager); bloqueio pelo `xsecurelock` no X11 e `gtklock` no Wayland, com a mesma aparência. |
-| **Componentes próprios** | big-wm 1.6.0 (sessões, temas, menus, integração), Big WM FileViewer 0.4.2, Central de DockApps 0.2.1, wmake-zones 0.6.2, Relógio e Calendário 0.3.2, Dock com Abas 0.4.5, big-recovery (do BigLinux, adaptado), big-keyboard 0.3.2, big-wm-display-resolution, Big Trust Alt 0.2.1, cerca de 30 dockapps. |
+| **Componentes próprios** | big-wm 1.6.1 (sessões, temas, menus, integração), Big WM FileViewer 0.4.2, Central de DockApps 0.2.1, wmake-zones 0.6.2, Relógio e Calendário 0.3.2, Dock com Abas 0.4.5, big-recovery (do BigLinux, adaptado), big-keyboard 0.3.2, big-wm-display-resolution, Big Trust Alt 0.2.1, cerca de 30 dockapps. |
 | **Drivers** | `big-driver-manager-cli` (do BigLinux): na live e na instalação, conforme a opção do boot (`driver=nonfree` na entrada recomendada, `driver=free` na 2). |
 | **Disco** | Btrfs com subvolumes `@` e `@home` (pontos de restauração), `/boot` dentro da raiz, memória virtual em zram e arquivo de swap (sem partição de swap). |
 | **Segurança** | Firewall `ufw` ligado; repositório `[big-wm]` assinado com a chave `2F36 D64F 633B BA80 052F 4893 4AF5 FC29 61C2 E4AF` (pacote `big-wm-keyring`); `SigLevel = Required`. |
